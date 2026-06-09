@@ -1,0 +1,501 @@
+CalisanID,Ad,Soyad,Cinsiyet,DogumTarihi,Yas,MedeniDurum,EgitimSeviyesi,Departman,Pozisyon,Yonetici,Sehir,IseGirisTarihi,KidemYil,BrutMaas,IseAlimKaynagi,Durum,AyrilmaTarihi,AyrilmaNedeni,MemnuniyetSkoru,BaglilikSkoru,AylikFazlaMesai,HaftalikUzaktanGun
+C0152,Ad_152,Soyad_152,Kadın,1974-12-30,50,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İzmir,2024-12-17,1.0,18546.0,İK Ajansı,Aktif,,,3.6,3.0,12,2
+C0085,Ad_85,Soyad_85,Kadın,1976-07-01,42,Bekâr,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Kocaeli,2018-06-21,7.5,41949.0,Kariyer Sitesi,Aktif,,,4.1,4.0,5,5
+C0187,Ad_187,Soyad_187,Erkek,1961-12-11,54,Evli,Ön Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2015-11-28,10.1,19555.0,Şirket Web Sitesi,Aktif,,,4.7,4.1,5,0
+C0022,Ad_22,Soyad_22,Erkek,1978-06-12,37,Evli,Yüksek Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Kocaeli,2015-06-03,10.6,29274.0,Kariyer Sitesi,Aktif,,,4.7,2.8,18,1
+C0076,Ad_76,Soyad_76,Kadın,1968-02-10,49,Bekâr,Doktora,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Bursa,2017-01-28,8.9,91630.0,Kariyer Sitesi,Aktif,,,3.2,2.4,0,5
+C0481,Ad_481,Soyad_481,Erkek,1960-10-15,58,Evli,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İzmir,2018-10-01,7.3,44252.0,Kariyer Sitesi,Aktif,,,3.0,3.7,12,2
+C0300,Ad_300,Soyad_300,Kadın,1993-12-27,24,Evli,Lisans,Üretim,Üretim Müdürü,Evet,Antalya,2017-12-21,8.0,18983.0,İK Ajansı,Aktif,,,3.2,4.3,12,2
+C0189,Ad_189,Soyad_189,Kadın,1983-11-01,32,Evli,Lisans,Satış,Satış Müdürü,Evet,İzmir,2015-10-24,10.2,37222.0,Referans,Aktif,,,2.8,4.1,5,2
+C0345,Ad_345,Soyad_345,Kadın,1989-02-15,32,Evli,Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Kocaeli,2021-02-07,4.9,35977.0,LinkedIn,Ayrıldı,2022-06-23,Kendi İşi,1.9,3.3,0,1
+C0135,Ad_135,Soyad_135,Kadın,1982-05-03,34,Evli,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Ankara,2016-04-24,9.7,57098.0,Şirket Web Sitesi,Aktif,,,3.5,2.4,8,5
+C0238,Ad_238,Soyad_238,Erkek,1983-11-18,36,Evli,Lisans,Finans,İç Denetçi,Hayır,Bursa,2019-11-09,6.1,46252.0,Referans,Aktif,,,3.1,3.7,2,0
+C0040,Ad_40,Soyad_40,Erkek,1965-06-13,57,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,Kocaeli,2022-05-30,3.6,79550.0,İK Ajansı,Ayrıldı,2023-06-21,Kendi İşi,3.1,2.0,0,0
+C0066,Ad_66,Soyad_66,Kadın,1977-04-04,43,Bekâr,Lise,Bilgi Teknolojileri,Veri Analisti,Hayır,Ankara,2020-03-24,5.8,15665.0,LinkedIn,Aktif,,,2.9,2.2,0,2
+C0110,Ad_110,Soyad_110,Kadın,1968-07-09,48,Bekâr,Ön Lisans,Pazarlama,Marka Yöneticisi,Hayır,İzmir,2016-06-27,9.5,39295.0,İK Ajansı,Aktif,,,3.3,3.7,0,0
+C0037,Ad_37,Soyad_37,Kadın,1961-07-14,58,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,İstanbul,2019-06-30,6.5,30848.0,Üniversite,Aktif,,,2.8,3.1,0,2
+C0199,Ad_199,Soyad_199,Erkek,1998-06-25,26,Evli,Lisans,Satış,Satış Müdürü,Evet,Bursa,2024-06-18,1.5,27573.0,İK Ajansı,Aktif,,,4.9,3.1,2,1
+C0067,Ad_67,Soyad_67,Kadın,1977-12-19,39,Evli,Lise,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,İzmir,2016-12-09,9.1,39599.0,LinkedIn,Aktif,,,3.4,2.3,8,3
+C0461,Ad_461,Soyad_461,Kadın,1974-01-04,43,Evli,Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2016-12-24,9.0,68961.0,İK Ajansı,Aktif,,,2.8,2.2,2,3
+C0257,Ad_257,Soyad_257,Kadın,1992-03-29,30,Bekâr,Lisans,İnsan Kaynakları,İK Uzmanı,Hayır,Ankara,2022-03-22,3.8,19184.0,Şirket Web Sitesi,Aktif,,,2.3,4.5,2,1
+C0241,Ad_241,Soyad_241,Kadın,1966-01-26,49,Bekâr,Yüksek Lisans,Finans,Finansal Analist,Hayır,Kocaeli,2015-01-14,11.0,43649.0,Kariyer Sitesi,Aktif,,,3.0,3.9,2,2
+C0445,Ad_445,Soyad_445,Kadın,1988-03-07,32,Evli,Lisans,Ar-Ge,Patent Uzmanı,Hayır,İzmir,2020-02-28,5.8,31489.0,Üniversite,Aktif,,,4.6,2.9,0,3
+C0313,Ad_313,Soyad_313,Kadın,1980-01-07,45,Bekâr,Yüksek Lisans,Üretim,Üretim Müdürü,Evet,İstanbul,2024-12-26,1.0,48978.0,Üniversite,Aktif,,,4.3,4.1,8,2
+C0288,Ad_288,Soyad_288,Erkek,1965-12-03,51,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,Ankara,2016-11-20,9.1,57154.0,Üniversite,Ayrıldı,2018-02-23,Kendi İşi,3.6,1.9,2,2
+C0143,Ad_143,Soyad_143,Kadın,1968-06-22,49,Evli,Ön Lisans,Satış,Satış Müdürü,Evet,İstanbul,2017-06-10,8.6,18264.0,İK Ajansı,Aktif,,,4.5,3.1,2,3
+C0431,Ad_431,Soyad_431,Erkek,1985-02-28,38,Bekâr,Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Ankara,2023-02-19,2.9,16902.0,Kariyer Sitesi,Ayrıldı,2024-09-01,Emeklilik,1.9,1.8,2,1
+C0463,Ad_463,Soyad_463,Erkek,1982-03-14,35,Bekâr,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,Ankara,2017-03-05,8.8,49700.0,İK Ajansı,Aktif,,,4.2,2.7,12,0
+C0368,Ad_368,Soyad_368,Kadın,1988-02-29,35,Evli,Ön Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İzmir,2023-02-20,2.9,13481.0,LinkedIn,Ayrıldı,2025-01-19,Şirket Kültürü,2.7,2.5,12,0
+C0297,Ad_297,Soyad_297,Kadın,1965-05-25,57,Bekâr,Ön Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Ankara,2022-05-11,3.6,32097.0,İK Ajansı,Aktif,,,3.1,2.6,0,2
+C0117,Ad_117,Soyad_117,Kadın,1992-10-15,23,Evli,Ön Lisans,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2015-10-10,10.2,47833.0,Referans,Aktif,,,3.8,3.7,8,1
+C0332,Ad_332,Soyad_332,Kadın,1971-06-27,52,Bekâr,Ön Lisans,Üretim,Üretim Operatörü,Hayır,Antalya,2023-06-14,2.6,26868.0,Referans,Aktif,,,2.7,2.3,5,2
+C0026,Ad_26,Soyad_26,Kadın,1988-10-10,35,Evli,Ön Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,İstanbul,2023-10-02,2.2,36596.0,Kariyer Sitesi,Aktif,,,4.0,3.7,5,0
+C0432,Ad_432,Soyad_432,Erkek,1985-10-12,32,Evli,Lise,Lojistik,Sevkiyat Koordinatörü,Hayır,İstanbul,2017-10-04,8.2,33598.0,Şirket Web Sitesi,Ayrıldı,2018-05-30,İş-Yaşam Dengesi,2.5,2.7,18,0
+C0449,Ad_449,Soyad_449,Kadın,1966-02-12,53,Evli,Lise,Ar-Ge,Tasarım Mühendisi,Hayır,İstanbul,2019-01-30,6.9,27434.0,Referans,Aktif,,,2.6,3.3,5,2
+C0150,Ad_150,Soyad_150,Erkek,1991-02-14,32,Evli,Lisans,Satış,Bölge Müdürü,Evet,İstanbul,2023-02-06,2.9,21013.0,İK Ajansı,Aktif,,,3.5,5.0,0,3
+C0015,Ad_15,Soyad_15,Erkek,1992-07-29,29,Evli,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İzmir,2021-07-22,4.4,71417.0,Referans,Aktif,,,2.1,3.8,0,5
+C0079,Ad_79,Soyad_79,Erkek,1981-01-10,41,Evli,Lise,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,İstanbul,2021-12-31,4.0,23588.0,LinkedIn,Aktif,,,3.0,4.8,8,3
+C0387,Ad_387,Soyad_387,Erkek,1994-01-16,26,Evli,Lisans,Lojistik,Lojistik Uzmanı,Hayır,İzmir,2020-01-10,6.0,36681.0,Şirket Web Sitesi,Aktif,,,2.8,2.4,12,5
+C0217,Ad_217,Soyad_217,Erkek,1986-03-13,32,Bekâr,Ön Lisans,Finans,Hazine Uzmanı,Hayır,Ankara,2018-03-05,7.8,29236.0,LinkedIn,Aktif,,,3.3,4.7,2,0
+C0051,Ad_51,Soyad_51,Erkek,1988-10-24,33,Evli,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2021-10-16,4.2,37285.0,Referans,Aktif,,,4.1,4.3,2,2
+C0214,Ad_214,Soyad_214,Kadın,1970-01-01,53,Evli,Yüksek Lisans,Finans,Bütçe Uzmanı,Hayır,Kocaeli,2022-12-19,3.0,25927.0,İK Ajansı,Aktif,,,4.1,2.9,8,0
+C0400,Ad_400,Soyad_400,Kadın,1982-05-26,40,Evli,Yüksek Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Kocaeli,2022-05-16,3.6,49832.0,Üniversite,Aktif,,,3.8,2.7,25,5
+C0360,Ad_360,Soyad_360,Kadın,1991-03-12,31,Evli,Yüksek Lisans,Üretim,Bakım Teknisyeni,Hayır,İstanbul,2022-03-04,3.8,52917.0,İK Ajansı,Aktif,,,2.4,3.4,0,2
+C0370,Ad_370,Soyad_370,Erkek,1990-09-08,31,Evli,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Antalya,2021-08-31,4.3,37664.0,İK Ajansı,Aktif,,,3.3,3.4,5,5
+C0282,Ad_282,Soyad_282,Erkek,1984-03-26,32,Bekâr,Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Ankara,2016-03-18,9.8,61139.0,LinkedIn,Aktif,,,4.2,3.1,5,3
+C0401,Ad_401,Soyad_401,Kadın,1978-01-24,42,Evli,Yüksek Lisans,Lojistik,Lojistik Uzmanı,Hayır,İstanbul,2020-01-14,6.0,32906.0,Referans,Aktif,,,3.2,2.5,25,0
+C0209,Ad_209,Soyad_209,Erkek,1993-12-11,31,Bekâr,Lisans,Finans,İç Denetçi,Hayır,Kocaeli,2024-12-03,1.1,41373.0,İK Ajansı,Ayrıldı,2025-10-05,Taşınma,4.1,3.4,5,1
+C0082,Ad_82,Soyad_82,Erkek,1966-08-26,58,Bekâr,Lisans,Pazarlama,SEO Uzmanı,Hayır,İstanbul,2024-08-11,1.4,41004.0,Üniversite,Aktif,,,4.8,4.2,0,1
+C0096,Ad_96,Soyad_96,Erkek,1969-08-15,55,Evli,Lisans,Pazarlama,Pazarlama Müdürü,Evet,İstanbul,2024-08-01,1.4,43164.0,İK Ajansı,Aktif,,,3.3,3.9,8,0
+C0231,Ad_231,Soyad_231,Kadın,1979-06-25,43,Evli,Yüksek Lisans,Finans,Finansal Analist,Hayır,Antalya,2022-06-14,3.6,38727.0,Kariyer Sitesi,Aktif,,,3.6,3.5,12,2
+C0333,Ad_333,Soyad_333,Kadın,1975-04-24,43,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,İzmir,2018-04-13,7.7,33373.0,Üniversite,Ayrıldı,2024-02-27,Maaş Yetersizliği,3.4,3.7,8,2
+C0028,Ad_28,Soyad_28,Erkek,1975-07-11,44,Bekâr,Lise,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2019-06-30,6.5,17601.0,LinkedIn,Aktif,,,3.9,1.8,8,3
+C0098,Ad_98,Soyad_98,Erkek,1992-05-03,25,Bekâr,Doktora,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Ankara,2017-04-27,8.7,63958.0,Referans,Aktif,,,3.0,2.9,0,2
+C0107,Ad_107,Soyad_107,Erkek,1975-04-22,44,Evli,Ön Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İstanbul,2019-04-11,6.7,48452.0,Referans,Aktif,,,4.5,3.8,5,0
+C0253,Ad_253,Soyad_253,Erkek,1976-05-31,48,Evli,Lisans,Finans,Muhasebeci,Hayır,Ankara,2024-05-19,1.6,45598.0,Referans,Aktif,,,4.5,4.0,0,1
+C0488,Ad_488,Soyad_488,Erkek,1973-03-30,50,Evli,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,Ankara,2023-03-18,2.8,62903.0,LinkedIn,Aktif,,,3.3,4.6,8,2
+C0465,Ad_465,Soyad_465,Erkek,1963-08-13,54,Evli,Yüksek Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2017-07-30,8.4,71121.0,Şirket Web Sitesi,Aktif,,,4.7,3.6,12,3
+C0436,Ad_436,Soyad_436,Erkek,1977-05-28,47,Evli,Lisans,Lojistik,Lojistik Uzmanı,Hayır,Kocaeli,2024-05-16,1.6,17891.0,Üniversite,Ayrıldı,2024-11-29,Kendi İşi,2.4,2.4,8,2
+C0128,Ad_128,Soyad_128,Kadın,1993-01-26,29,Bekâr,Lisans,Pazarlama,SEO Uzmanı,Hayır,İstanbul,2022-01-19,4.0,52968.0,Şirket Web Sitesi,Ayrıldı,2025-11-18,Emeklilik,1.9,3.5,2,5
+C0433,Ad_433,Soyad_433,Erkek,1997-02-07,27,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,Kocaeli,2024-02-01,1.9,27884.0,LinkedIn,Aktif,,,2.9,3.8,0,5
+C0377,Ad_377,Soyad_377,Erkek,1974-01-25,48,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Kocaeli,2022-01-13,4.0,24115.0,Referans,Aktif,,,3.2,3.2,18,0
+C0437,Ad_437,Soyad_437,Kadın,1981-10-15,41,Bekâr,Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Antalya,2022-10-05,3.2,49254.0,Referans,Aktif,,,3.7,3.7,0,1
+C0108,Ad_108,Soyad_108,Kadın,1996-03-20,27,Evli,Yüksek Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İzmir,2023-03-14,2.8,51793.0,Üniversite,Aktif,,,3.7,4.6,0,1
+C0174,Ad_174,Soyad_174,Erkek,1995-04-08,26,Bekâr,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2021-04-01,4.8,58927.0,Kariyer Sitesi,Aktif,,,3.2,4.7,12,2
+C0167,Ad_167,Soyad_167,Erkek,1989-12-30,32,Bekâr,Lisans,Satış,Satış Temsilcisi,Hayır,İstanbul,2021-12-22,4.0,54835.0,Referans,Aktif,,,3.3,3.0,8,5
+C0441,Ad_441,Soyad_441,Erkek,2000-12-14,24,Bekâr,Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,İstanbul,2024-12-08,1.1,60827.0,Referans,Aktif,,,4.2,3.9,2,1
+C0397,Ad_397,Soyad_397,Kadın,1986-01-02,31,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,İstanbul,2016-12-25,9.0,56753.0,İK Ajansı,Ayrıldı,2023-12-07,Maaş Yetersizliği,2.7,1.8,5,1
+C0097,Ad_97,Soyad_97,Kadın,1975-07-06,47,Bekâr,Yüksek Lisans,Pazarlama,SEO Uzmanı,Hayır,Antalya,2022-06-24,3.5,46590.0,Referans,Ayrıldı,2025-09-28,Emeklilik,3.9,3.9,5,0
+C0156,Ad_156,Soyad_156,Kadın,1988-06-25,29,Evli,Yüksek Lisans,Satış,Bölge Müdürü,Evet,Kocaeli,2017-06-18,8.5,37511.0,LinkedIn,Aktif,,,2.7,2.7,5,2
+C0090,Ad_90,Soyad_90,Erkek,1995-06-17,26,Bekâr,Yüksek Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İstanbul,2021-06-10,4.6,21520.0,Kariyer Sitesi,Aktif,,,4.5,3.0,5,2
+C0415,Ad_415,Soyad_415,Erkek,1966-01-26,58,Evli,Yüksek Lisans,Lojistik,Lojistik Müdürü,Evet,Antalya,2024-01-12,2.0,39978.0,Kariyer Sitesi,Aktif,,,4.4,2.1,2,0
+C0365,Ad_365,Soyad_365,Kadın,1997-07-02,25,Evli,Yüksek Lisans,Üretim,Bakım Teknisyeni,Hayır,Kocaeli,2022-06-26,3.5,28956.0,Şirket Web Sitesi,Aktif,,,2.6,3.4,12,2
+C0092,Ad_92,Soyad_92,Erkek,1983-10-25,38,Bekâr,Lisans,Pazarlama,Pazarlama Müdürü,Evet,Kocaeli,2021-10-15,4.2,41789.0,İK Ajansı,Aktif,,,3.7,3.8,2,0
+C0213,Ad_213,Soyad_213,Kadın,1967-08-15,57,Evli,Yüksek Lisans,Finans,Finans Müdürü,Evet,İstanbul,2024-07-31,1.4,21226.0,Kariyer Sitesi,Aktif,,,3.5,1.2,2,2
+C0321,Ad_321,Soyad_321,Erkek,1963-04-14,54,Bekâr,Yüksek Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2017-03-31,8.8,23097.0,Şirket Web Sitesi,Aktif,,,2.5,3.8,5,2
+C0124,Ad_124,Soyad_124,Kadın,1975-02-12,47,Bekâr,Yüksek Lisans,Pazarlama,SEO Uzmanı,Hayır,İzmir,2022-01-31,3.9,42394.0,Referans,Aktif,,,3.2,4.4,2,1
+C0064,Ad_64,Soyad_64,Erkek,1973-02-13,50,Bekâr,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İzmir,2023-02-01,2.9,32037.0,Üniversite,Aktif,,,4.3,3.3,18,3
+C0343,Ad_343,Soyad_343,Erkek,1960-05-21,56,Evli,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Bursa,2016-05-07,9.7,17347.0,Üniversite,Aktif,,,2.9,3.2,2,2
+C0278,Ad_278,Soyad_278,Kadın,1996-05-24,23,Bekâr,Lisans,İnsan Kaynakları,Bordro Uzmanı,Hayır,İzmir,2019-05-19,6.6,39558.0,LinkedIn,Aktif,,,3.6,1.7,8,3
+C0056,Ad_56,Soyad_56,Erkek,1981-02-13,39,Bekâr,Ön Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Ankara,2020-02-04,5.9,27008.0,LinkedIn,Aktif,,,4.0,3.4,2,2
+C0357,Ad_357,Soyad_357,Kadın,2001-07-07,23,Evli,Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İzmir,2024-07-01,1.5,37101.0,İK Ajansı,Aktif,,,3.8,4.0,8,3
+C0147,Ad_147,Soyad_147,Kadın,1967-12-23,55,Bekâr,Lisans,Satış,Satış Direktörü,Evet,Antalya,2022-12-09,3.1,56729.0,Referans,Ayrıldı,2025-06-10,Maaş Yetersizliği,1.0,3.8,8,1
+C0012,Ad_12,Soyad_12,Erkek,1978-06-04,43,Evli,Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Ankara,2021-05-24,4.6,31363.0,Üniversite,Aktif,,,1.5,3.3,5,3
+C0250,Ad_250,Soyad_250,Erkek,1973-03-03,44,Bekâr,Lise,Finans,İç Denetçi,Hayır,Ankara,2017-02-20,8.9,14617.0,İK Ajansı,Aktif,,,4.1,3.9,2,0
+C0001,Ad_1,Soyad_1,Erkek,1976-08-12,39,Bekâr,Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,İzmir,2015-08-03,10.4,75355.0,İK Ajansı,Aktif,,,3.4,3.5,0,2
+C0426,Ad_426,Soyad_426,Kadın,2000-07-14,24,Evli,Yüksek Lisans,Lojistik,Lojistik Uzmanı,Hayır,Kocaeli,2024-07-08,1.5,48672.0,Şirket Web Sitesi,Aktif,,,4.2,1.6,25,5
+C0099,Ad_99,Soyad_99,Erkek,1968-11-16,52,Evli,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Kocaeli,2020-11-03,5.2,18525.0,Kariyer Sitesi,Aktif,,,4.0,3.7,0,0
+C0188,Ad_188,Soyad_188,Erkek,1972-11-09,50,Bekâr,Ön Lisans,Satış,Satış Müdürü,Evet,Ankara,2022-10-28,3.2,24317.0,Şirket Web Sitesi,Aktif,,,3.5,1.3,2,2
+C0031,Ad_31,Soyad_31,Erkek,1965-05-14,57,Evli,Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,Ankara,2022-04-30,3.7,21608.0,Referans,Aktif,,,4.3,4.4,0,0
+C0326,Ad_326,Soyad_326,Kadın,1988-10-29,35,Evli,Ön Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Antalya,2023-10-21,2.2,29544.0,Şirket Web Sitesi,Aktif,,,3.2,3.6,0,2
+C0291,Ad_291,Soyad_291,Kadın,1992-06-16,26,Bekâr,Lise,Üretim,Bakım Teknisyeni,Hayır,Antalya,2018-06-10,7.6,34851.0,Kariyer Sitesi,Aktif,,,4.0,2.0,2,3
+C0425,Ad_425,Soyad_425,Kadın,1989-06-14,32,Evli,Yüksek Lisans,Lojistik,Depo Sorumlusu,Hayır,Ankara,2021-06-06,4.6,50976.0,İK Ajansı,Aktif,,,3.2,3.8,5,3
+C0116,Ad_116,Soyad_116,Erkek,1976-05-06,40,Evli,Lisans,Pazarlama,SEO Uzmanı,Hayır,Kocaeli,2016-04-26,9.7,28127.0,Referans,Aktif,,,3.0,3.9,8,0
+C0011,Ad_11,Soyad_11,Kadın,1973-04-25,50,Evli,Yüksek Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Kocaeli,2023-04-13,2.7,33037.0,İK Ajansı,Aktif,,,3.3,3.7,8,0
+C0319,Ad_319,Soyad_319,Erkek,1997-04-27,23,Bekâr,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İstanbul,2020-04-21,5.7,21567.0,İK Ajansı,Ayrıldı,2025-07-29,Kendi İşi,3.1,2.1,18,2
+C0016,Ad_16,Soyad_16,Kadın,1994-04-22,25,Evli,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İzmir,2019-04-16,6.7,73827.0,Kariyer Sitesi,Ayrıldı,2021-02-25,Şirket Kültürü,2.1,2.5,5,0
+C0420,Ad_420,Soyad_420,Kadın,1997-03-19,23,Evli,Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,İzmir,2020-03-13,5.8,51962.0,LinkedIn,Ayrıldı,2022-07-03,Maaş Yetersizliği,2.6,2.7,5,3
+C0410,Ad_410,Soyad_410,Erkek,1973-05-29,48,Bekâr,Lisans,Lojistik,Gümrük Uzmanı,Hayır,Ankara,2021-05-17,4.6,29529.0,Şirket Web Sitesi,Aktif,,,4.1,4.1,5,2
+C0087,Ad_87,Soyad_87,Erkek,1966-11-04,58,Bekâr,Lisans,Pazarlama,Pazarlama Müdürü,Evet,İstanbul,2024-10-20,1.2,30960.0,Referans,Ayrıldı,2025-08-10,Şirket Kültürü,1.9,3.0,18,0
+C0284,Ad_284,Soyad_284,Erkek,1993-01-31,31,Bekâr,Lisans,İnsan Kaynakları,İK Müdürü,Evet,İstanbul,2024-01-24,1.9,42603.0,Kariyer Sitesi,Aktif,,,3.9,3.9,5,2
+C0083,Ad_83,Soyad_83,Kadın,1972-03-17,51,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,Kocaeli,2023-03-05,2.8,21507.0,İK Ajansı,Aktif,,,2.5,3.1,2,2
+C0019,Ad_19,Soyad_19,Kadın,1966-03-27,54,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,Ankara,2020-03-13,5.8,26285.0,Şirket Web Sitesi,Ayrıldı,2025-07-30,Şirket Kültürü,2.3,4.5,0,2
+C0160,Ad_160,Soyad_160,Kadın,1990-03-31,31,Evli,Yüksek Lisans,Satış,Satış Müdürü,Evet,Antalya,2021-03-23,4.8,38605.0,Kariyer Sitesi,Aktif,,,2.5,3.3,5,0
+C0489,Ad_489,Soyad_489,Erkek,1982-05-08,38,Evli,Ön Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,İzmir,2020-04-28,5.7,37842.0,Referans,Aktif,,,4.0,3.7,2,0
+C0404,Ad_404,Soyad_404,Erkek,1970-04-29,51,Evli,Ön Lisans,Lojistik,Gümrük Uzmanı,Hayır,İstanbul,2021-04-16,4.7,27012.0,Şirket Web Sitesi,Aktif,,,3.1,2.3,8,0
+C0406,Ad_406,Soyad_406,Erkek,1967-01-21,48,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,Ankara,2015-01-09,11.0,28639.0,İK Ajansı,Aktif,,,3.5,3.4,0,2
+C0337,Ad_337,Soyad_337,Kadın,1963-05-21,58,Evli,Ön Lisans,Üretim,Bakım Teknisyeni,Hayır,Ankara,2021-05-06,4.7,33465.0,LinkedIn,Aktif,,,4.0,2.5,18,3
+C0161,Ad_161,Soyad_161,Erkek,1977-05-12,41,Evli,Yüksek Lisans,Satış,Satış Direktörü,Evet,Ankara,2018-05-02,7.7,76527.0,Referans,Ayrıldı,2022-03-11,Şirket Kültürü,2.4,3.5,0,3
+C0172,Ad_172,Soyad_172,Erkek,1962-11-17,54,Evli,Lise,Satış,İç Satış Uzmanı,Hayır,Ankara,2016-11-03,9.2,26484.0,Kariyer Sitesi,Aktif,,,3.4,5.0,0,2
+C0329,Ad_329,Soyad_329,Erkek,1975-09-16,41,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,İstanbul,2016-09-05,9.3,36504.0,LinkedIn,Aktif,,,3.5,2.9,2,0
+C0380,Ad_380,Soyad_380,Erkek,1977-06-11,43,Evli,Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Ankara,2020-05-31,5.6,43854.0,LinkedIn,Ayrıldı,2023-07-18,Maaş Yetersizliği,2.1,1.7,18,5
+C0222,Ad_222,Soyad_222,Erkek,1981-08-02,35,Bekâr,Lisans,Finans,İç Denetçi,Hayır,İzmir,2016-07-24,9.4,55827.0,İK Ajansı,Aktif,,,1.9,3.7,2,0
+C0260,Ad_260,Soyad_260,Kadın,1967-08-03,56,Bekâr,Lisans,İnsan Kaynakları,Organizasyon Geliştirme Uzmanı,Hayır,Bursa,2023-07-20,2.5,23778.0,LinkedIn,Ayrıldı,2024-03-15,Kendi İşi,3.2,1.4,5,3
+C0141,Ad_141,Soyad_141,Kadın,1996-08-22,22,Evli,Lisans,Satış,Satış Temsilcisi,Hayır,Antalya,2018-08-17,7.4,27976.0,Referans,Ayrıldı,2020-09-24,İş-Yaşam Dengesi,2.9,2.5,5,3
+C0249,Ad_249,Soyad_249,Erkek,1982-01-12,37,Evli,Lisans,Finans,Muhasebeci,Hayır,İzmir,2019-01-03,7.0,19465.0,İK Ajansı,Aktif,,,3.9,3.8,12,1
+C0050,Ad_50,Soyad_50,Kadın,1974-03-18,50,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,Ankara,2024-03-05,1.8,47447.0,İK Ajansı,Aktif,,,4.1,2.0,2,0
+C0310,Ad_310,Soyad_310,Erkek,2000-07-11,23,Bekâr,Yüksek Lisans,Üretim,Üretim Müdürü,Evet,Ankara,2023-07-06,2.5,37454.0,Kariyer Sitesi,Aktif,,,4.0,2.9,0,1
+C0486,Ad_486,Soyad_486,Kadın,1968-02-13,54,Evli,Yüksek Lisans,Ar-Ge,Patent Uzmanı,Hayır,İstanbul,2022-01-30,3.9,78396.0,Üniversite,Aktif,,,2.3,1.4,12,0
+C0162,Ad_162,Soyad_162,Kadın,1987-07-30,28,Evli,Lisans,Satış,Bölge Müdürü,Evet,Kocaeli,2015-07-23,10.4,71903.0,Kariyer Sitesi,Aktif,,,3.7,3.1,2,3
+C0435,Ad_435,Soyad_435,Kadın,1967-01-07,54,Evli,Lisans,Lojistik,Depo Sorumlusu,Hayır,İstanbul,2020-12-24,5.0,38650.0,Şirket Web Sitesi,Aktif,,,5.0,2.3,2,3
+C0292,Ad_292,Soyad_292,Kadın,1985-04-03,36,Bekâr,Lisans,Üretim,Üretim Müdürü,Evet,İstanbul,2021-03-25,4.8,15234.0,Üniversite,Aktif,,,3.4,2.7,2,0
+C0270,Ad_270,Soyad_270,Erkek,1977-04-25,47,Bekâr,Yüksek Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,Antalya,2024-04-13,1.7,45519.0,LinkedIn,Aktif,,,5.0,3.1,12,2
+C0307,Ad_307,Soyad_307,Kadın,1972-09-06,47,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Antalya,2019-08-26,6.4,38761.0,Referans,Aktif,,,3.9,3.6,2,3
+C0164,Ad_164,Soyad_164,Kadın,1991-12-21,27,Evli,Ön Lisans,Satış,İç Satış Uzmanı,Hayır,İzmir,2018-12-14,7.1,46513.0,LinkedIn,Aktif,,,2.7,3.8,8,0
+C0439,Ad_439,Soyad_439,Kadın,1973-05-01,46,Bekâr,Doktora,Lojistik,Tedarik Zinciri Analisti,Hayır,Ankara,2019-04-20,6.7,65333.0,LinkedIn,Aktif,,,4.4,2.9,2,3
+C0293,Ad_293,Soyad_293,Erkek,1971-07-11,51,Evli,Lisans,Üretim,Bakım Teknisyeni,Hayır,İzmir,2022-06-28,3.5,43943.0,Kariyer Sitesi,Aktif,,,3.1,3.5,5,2
+C0004,Ad_4,Soyad_4,Kadın,1996-07-20,22,Bekâr,Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,Kocaeli,2018-07-15,7.5,47024.0,Şirket Web Sitesi,Aktif,,,2.0,3.2,8,3
+C0114,Ad_114,Soyad_114,Erkek,1992-02-22,30,Bekâr,Ön Lisans,Pazarlama,SEO Uzmanı,Hayır,İzmir,2022-02-14,3.9,33080.0,İK Ajansı,Ayrıldı,2024-09-27,Kendi İşi,2.9,2.8,0,3
+C0485,Ad_485,Soyad_485,Kadın,1975-04-10,43,Evli,Yüksek Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İstanbul,2018-03-30,7.8,54557.0,Üniversite,Aktif,,,4.6,3.4,5,2
+C0094,Ad_94,Soyad_94,Erkek,1980-11-24,42,Bekâr,Lisans,Pazarlama,İçerik Yöneticisi,Hayır,Ankara,2022-11-14,3.1,44058.0,Üniversite,Ayrıldı,2025-03-19,Emeklilik,4.2,2.6,12,5
+C0080,Ad_80,Soyad_80,Kadın,1960-12-03,55,Evli,Yüksek Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Kocaeli,2015-11-20,10.1,95379.0,Üniversite,Aktif,,,4.7,4.0,12,0
+C0154,Ad_154,Soyad_154,Erkek,1992-11-28,26,Bekâr,Lisans,Satış,Satış Müdürü,Evet,İzmir,2018-11-22,7.1,27611.0,LinkedIn,Aktif,,,4.8,2.7,8,3
+C0384,Ad_384,Soyad_384,Erkek,1991-03-15,27,Bekâr,Yüksek Lisans,Lojistik,Gümrük Uzmanı,Hayır,İzmir,2018-03-08,7.8,56435.0,Kariyer Sitesi,Aktif,,,3.3,3.5,12,2
+C0003,Ad_3,Soyad_3,Kadın,2000-11-16,23,Bekâr,Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Ankara,2023-11-11,2.1,32426.0,Referans,Aktif,,,2.0,3.5,8,2
+C0125,Ad_125,Soyad_125,Erkek,1972-02-11,46,Bekâr,Ön Lisans,Pazarlama,Pazarlama Müdürü,Evet,İstanbul,2018-01-30,7.9,38708.0,Şirket Web Sitesi,Ayrıldı,2019-09-01,Kendi İşi,1.8,1.0,12,0
+C0091,Ad_91,Soyad_91,Erkek,1998-10-29,22,Bekâr,Ön Lisans,Pazarlama,Pazarlama Müdürü,Evet,Kocaeli,2020-10-23,5.2,47273.0,İK Ajansı,Aktif,,,2.9,1.6,0,3
+C0007,Ad_7,Soyad_7,Kadın,1985-02-18,30,Evli,Lisans,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,İzmir,2015-02-11,10.9,45836.0,Şirket Web Sitesi,Aktif,,,3.7,3.5,2,0
+C0059,Ad_59,Soyad_59,Erkek,1989-10-05,32,Evli,Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,Kocaeli,2021-09-27,4.3,55927.0,LinkedIn,Ayrıldı,2025-07-11,Yönetim,3.2,2.8,0,2
+C0142,Ad_142,Soyad_142,Erkek,1986-07-16,32,Bekâr,Ön Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Antalya,2018-07-08,7.5,52929.0,Şirket Web Sitesi,Aktif,,,2.3,1.5,25,2
+C0006,Ad_6,Soyad_6,Erkek,1971-03-05,44,Evli,Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Ankara,2015-02-22,10.9,75221.0,Üniversite,Ayrıldı,2022-09-13,Yönetim,1.0,1.7,2,2
+C0265,Ad_265,Soyad_265,Kadın,1973-07-30,44,Bekâr,Yüksek Lisans,İnsan Kaynakları,İK Müdürü,Evet,Antalya,2017-07-19,8.5,29579.0,Referans,Aktif,,,2.5,3.7,2,3
+C0294,Ad_294,Soyad_294,Kadın,1994-05-09,29,Evli,Lisans,Üretim,Üretim Müdürü,Evet,İzmir,2023-05-02,2.7,29132.0,Şirket Web Sitesi,Aktif,,,3.9,4.4,8,2
+C0206,Ad_206,Soyad_206,Erkek,1978-04-26,38,Evli,Lisans,Finans,Hazine Uzmanı,Hayır,İstanbul,2016-04-16,9.7,48204.0,İK Ajansı,Aktif,,,3.6,2.5,12,1
+C0204,Ad_204,Soyad_204,Erkek,1965-07-07,56,Evli,Lisans,Satış,Satış Müdürü,Evet,İzmir,2021-06-23,4.5,46161.0,Referans,Aktif,,,3.5,1.8,0,5
+C0372,Ad_372,Soyad_372,Kadın,1961-01-25,54,Evli,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İstanbul,2015-01-12,11.0,25738.0,Şirket Web Sitesi,Aktif,,,2.7,2.5,5,3
+C0119,Ad_119,Soyad_119,Erkek,1978-10-04,45,Evli,Yüksek Lisans,Pazarlama,Pazarlama Müdürü,Evet,İstanbul,2023-09-23,2.3,21195.0,Kariyer Sitesi,Ayrıldı,2024-10-17,Yönetim,2.5,1.8,5,2
+C0324,Ad_324,Soyad_324,Erkek,1991-01-02,33,Evli,Ön Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2023-12-25,2.0,34016.0,Şirket Web Sitesi,Aktif,,,5.0,4.3,25,5
+C0077,Ad_77,Soyad_77,Erkek,1973-07-07,43,Bekâr,Ön Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,İstanbul,2016-06-26,9.5,58272.0,Kariyer Sitesi,Aktif,,,3.6,4.1,0,0
+C0227,Ad_227,Soyad_227,Erkek,1980-05-26,43,Bekâr,Yüksek Lisans,Finans,Finans Müdürü,Evet,Ankara,2023-05-16,2.6,25920.0,LinkedIn,Ayrıldı,2024-03-13,Kariyer Gelişimi,3.4,2.9,2,3
+C0349,Ad_349,Soyad_349,Erkek,1998-05-20,24,Bekâr,Lisans,Üretim,Vardiya Amiri,Evet,İstanbul,2022-05-14,3.6,44456.0,İK Ajansı,Aktif,,,3.6,3.4,12,0
+C0166,Ad_166,Soyad_166,Erkek,1984-08-09,34,Bekâr,Lisans,Satış,Satış Müdürü,Evet,Ankara,2018-08-01,7.4,35103.0,Üniversite,Aktif,,,3.4,3.3,2,0
+C0427,Ad_427,Soyad_427,Erkek,1983-11-21,32,Bekâr,Lisans,Lojistik,Gümrük Uzmanı,Hayır,İzmir,2015-11-13,10.1,47607.0,Şirket Web Sitesi,Aktif,,,2.0,3.4,8,3
+C0424,Ad_424,Soyad_424,Kadın,1974-03-30,48,Evli,Yüksek Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,İstanbul,2022-03-18,3.8,60102.0,Referans,Aktif,,,3.3,4.5,18,5
+C0497,Ad_497,Soyad_497,Erkek,1995-07-02,29,Evli,Lisans,Ar-Ge,Patent Uzmanı,Hayır,İzmir,2024-06-24,1.5,28438.0,İK Ajansı,Ayrıldı,2025-11-27,Kendi İşi,2.8,2.2,5,5
+C0021,Ad_21,Soyad_21,Kadın,1968-10-16,47,Bekâr,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İzmir,2015-10-05,10.2,27229.0,İK Ajansı,Aktif,,,3.0,3.3,2,0
+C0276,Ad_276,Soyad_276,Kadın,1965-03-01,58,Evli,Yüksek Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,İstanbul,2023-02-15,2.9,56698.0,İK Ajansı,Aktif,,,2.8,1.8,0,1
+C0146,Ad_146,Soyad_146,Erkek,2001-11-26,22,Evli,Lise,Satış,Bölge Müdürü,Evet,Ankara,2023-11-21,2.1,23500.0,LinkedIn,Aktif,,,3.1,3.7,0,0
+C0100,Ad_100,Soyad_100,Kadın,1967-01-04,54,Evli,Ön Lisans,Pazarlama,SEO Uzmanı,Hayır,Kocaeli,2020-12-21,5.0,23755.0,Üniversite,Aktif,,,3.7,3.8,12,5
+C0266,Ad_266,Soyad_266,Kadın,1983-04-15,38,Bekâr,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,Kocaeli,2021-04-05,4.7,53157.0,Kariyer Sitesi,Aktif,,,2.9,2.4,18,0
+C0462,Ad_462,Soyad_462,Erkek,1965-01-26,57,Evli,Yüksek Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İzmir,2022-01-12,4.0,75412.0,İK Ajansı,Ayrıldı,2023-10-26,Maaş Yetersizliği,3.4,2.2,0,2
+C0478,Ad_478,Soyad_478,Erkek,1997-02-17,25,Bekâr,Lisans,Ar-Ge,Patent Uzmanı,Hayır,İstanbul,2022-02-11,3.9,66857.0,İK Ajansı,Aktif,,,3.3,4.8,18,1
+C0254,Ad_254,Soyad_254,Erkek,1994-10-17,28,Bekâr,Ön Lisans,Finans,Muhasebeci,Hayır,İstanbul,2022-10-10,3.2,41386.0,Şirket Web Sitesi,Aktif,,,2.9,3.8,0,3
+C0305,Ad_305,Soyad_305,Kadın,1991-06-29,26,Evli,Lise,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2017-06-22,8.5,20076.0,LinkedIn,Aktif,,,3.1,3.7,2,5
+C0120,Ad_120,Soyad_120,Erkek,1960-03-17,55,Evli,Ön Lisans,Pazarlama,İçerik Yöneticisi,Hayır,Antalya,2015-03-04,10.8,43823.0,LinkedIn,Aktif,,,4.4,1.7,5,1
+C0190,Ad_190,Soyad_190,Kadın,1976-03-08,40,Evli,Lisans,Satış,Satış Direktörü,Evet,Ankara,2016-02-27,9.8,33206.0,Şirket Web Sitesi,Aktif,,,2.6,5.0,8,0
+C0386,Ad_386,Soyad_386,Kadın,1976-02-12,48,Bekâr,Yüksek Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Kocaeli,2024-01-31,1.9,42117.0,Referans,Aktif,,,4.5,3.1,5,3
+C0191,Ad_191,Soyad_191,Erkek,1984-11-24,36,Bekâr,Lise,Satış,Anahtar Müşteri Yöneticisi,Hayır,Antalya,2020-11-15,5.1,35316.0,Şirket Web Sitesi,Aktif,,,4.8,5.0,5,2
+C0336,Ad_336,Soyad_336,Erkek,1972-03-26,47,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Kocaeli,2019-03-15,6.8,31448.0,İK Ajansı,Aktif,,,1.0,4.0,8,1
+C0211,Ad_211,Soyad_211,Kadın,1977-08-06,41,Evli,Lisans,Finans,Muhasebeci,Hayır,Kocaeli,2018-07-27,7.4,62424.0,İK Ajansı,Aktif,,,2.7,4.5,18,5
+C0065,Ad_65,Soyad_65,Erkek,1972-01-11,49,Bekâr,Ön Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,İstanbul,2020-12-29,5.0,39416.0,İK Ajansı,Aktif,,,3.9,2.1,25,0
+C0224,Ad_224,Soyad_224,Erkek,1997-01-24,22,Bekâr,Lise,Finans,İç Denetçi,Hayır,İzmir,2019-01-19,7.0,14400.0,LinkedIn,Aktif,,,3.0,1.8,2,5
+C0165,Ad_165,Soyad_165,Kadın,1973-09-25,46,Evli,Lisans,Satış,Satış Müdürü,Evet,İzmir,2019-09-14,6.3,53450.0,LinkedIn,Aktif,,,3.8,2.8,0,5
+C0106,Ad_106,Soyad_106,Erkek,1988-11-20,32,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İstanbul,2020-11-12,5.1,57439.0,Kariyer Sitesi,Aktif,,,4.8,3.6,18,2
+C0422,Ad_422,Soyad_422,Erkek,1980-09-26,44,Bekâr,Ön Lisans,Lojistik,Depo Sorumlusu,Hayır,Antalya,2024-09-15,1.3,11708.0,Şirket Web Sitesi,Aktif,,,5.0,3.5,5,0
+C0089,Ad_89,Soyad_89,Erkek,1977-07-12,41,Bekâr,Ön Lisans,Pazarlama,Marka Yöneticisi,Hayır,Ankara,2018-07-02,7.5,51010.0,Kariyer Sitesi,Ayrıldı,2023-01-29,Şirket Kültürü,2.7,1.8,8,3
+C0139,Ad_139,Soyad_139,Kadın,1967-07-25,50,Evli,Lisans,Satış,Satış Temsilcisi,Hayır,Ankara,2017-07-12,8.5,50542.0,İK Ajansı,Ayrıldı,2019-05-18,Yönetim,2.2,2.6,2,3
+C0144,Ad_144,Soyad_144,Erkek,1969-10-16,48,Bekâr,Ön Lisans,Satış,Satış Temsilcisi,Hayır,İstanbul,2017-10-04,8.2,42447.0,Referans,Aktif,,,4.8,3.9,12,2
+C0494,Ad_494,Soyad_494,Kadın,1983-12-16,39,Evli,Lisans,Ar-Ge,Patent Uzmanı,Hayır,Bursa,2022-12-06,3.1,33935.0,Üniversite,Aktif,,,2.3,3.1,8,1
+C0362,Ad_362,Soyad_362,Erkek,1991-01-20,26,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,İstanbul,2017-01-13,9.0,32036.0,Kariyer Sitesi,Aktif,,,5.0,3.3,2,3
+C0115,Ad_115,Soyad_115,Erkek,1993-01-24,25,Evli,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Ankara,2018-01-18,8.0,53621.0,LinkedIn,Aktif,,,4.5,2.8,18,1
+C0210,Ad_210,Soyad_210,Erkek,1970-12-16,51,Evli,Lisans,Finans,İç Denetçi,Hayır,Kocaeli,2021-12-03,4.1,39806.0,İK Ajansı,Ayrıldı,2024-10-25,Kendi İşi,2.0,1.5,12,0
+C0039,Ad_39,Soyad_39,Erkek,1989-03-08,27,Evli,Lisans,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,İzmir,2016-03-01,9.8,62516.0,İK Ajansı,Aktif,,,3.4,4.2,0,2
+C0220,Ad_220,Soyad_220,Erkek,1960-04-03,58,Evli,Lisans,Finans,Finansal Analist,Hayır,İstanbul,2018-03-20,7.8,60762.0,LinkedIn,Aktif,,,2.6,4.7,0,0
+C0339,Ad_339,Soyad_339,Kadın,1988-01-01,28,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,İzmir,2015-12-25,10.0,48577.0,Kariyer Sitesi,Aktif,,,4.8,3.7,2,0
+C0261,Ad_261,Soyad_261,Kadın,1991-09-05,28,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,İstanbul,2019-08-29,6.3,23847.0,İK Ajansı,Aktif,,,2.8,3.3,8,0
+C0061,Ad_61,Soyad_61,Erkek,1981-09-21,35,Evli,Yüksek Lisans,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,Bursa,2016-09-12,9.3,34162.0,Kariyer Sitesi,Aktif,,,3.4,3.6,5,0
+C0182,Ad_182,Soyad_182,Erkek,1995-07-16,27,Bekâr,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2022-07-09,3.5,27584.0,Referans,Aktif,,,3.5,2.8,25,5
+C0458,Ad_458,Soyad_458,Kadın,1965-06-04,52,Bekâr,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,Ankara,2017-05-22,8.6,29618.0,İK Ajansı,Aktif,,,3.5,4.8,5,2
+C0256,Ad_256,Soyad_256,Kadın,1979-06-19,40,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,İzmir,2019-06-09,6.6,31478.0,Referans,Aktif,,,3.4,2.7,2,3
+C0032,Ad_32,Soyad_32,Erkek,1970-11-09,45,Bekâr,Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,Antalya,2015-10-29,10.2,38963.0,Referans,Aktif,,,3.1,3.1,5,5
+C0130,Ad_130,Soyad_130,Erkek,1974-04-25,46,Evli,Yüksek Lisans,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2020-04-13,5.7,35498.0,İK Ajansı,Aktif,,,3.6,2.3,5,3
+C0194,Ad_194,Soyad_194,Kadın,1982-07-10,39,Evli,Lisans,Satış,Satış Müdürü,Evet,Ankara,2021-06-30,4.5,49211.0,İK Ajansı,Aktif,,,4.4,2.7,5,2
+C0289,Ad_289,Soyad_289,Erkek,1972-08-12,51,Evli,Lisans,İnsan Kaynakları,Organizasyon Geliştirme Uzmanı,Hayır,İzmir,2023-07-31,2.4,23581.0,LinkedIn,Aktif,,,4.3,2.5,12,2
+C0255,Ad_255,Soyad_255,Erkek,1970-06-14,54,Evli,Ön Lisans,Finans,Muhasebeci,Hayır,Ankara,2024-05-31,1.6,31583.0,İK Ajansı,Aktif,,,3.8,3.3,0,2
+C0385,Ad_385,Soyad_385,Kadın,1968-02-21,56,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,İzmir,2024-02-07,1.9,45158.0,Şirket Web Sitesi,Aktif,,,4.5,3.2,0,3
+C0471,Ad_471,Soyad_471,Kadın,1973-07-04,50,Bekâr,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,Ankara,2023-06-22,2.5,44914.0,İK Ajansı,Aktif,,,3.6,1.9,5,0
+C0184,Ad_184,Soyad_184,Erkek,1984-06-16,39,Bekâr,Lisans,Satış,Bölge Müdürü,Evet,Kocaeli,2023-06-07,2.6,44696.0,Kariyer Sitesi,Aktif,,,3.4,2.2,18,3
+C0126,Ad_126,Soyad_126,Kadın,1989-12-10,32,Bekâr,Lise,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Kocaeli,2021-12-02,4.1,18909.0,Referans,Aktif,,,3.3,3.5,0,3
+C0235,Ad_235,Soyad_235,Kadın,1959-02-24,57,Evli,Yüksek Lisans,Finans,Finans Müdürü,Evet,Ankara,2016-02-10,9.9,48439.0,LinkedIn,Aktif,,,2.3,3.1,5,0
+C0127,Ad_127,Soyad_127,Kadın,1992-09-07,27,Evli,Ön Lisans,Pazarlama,SEO Uzmanı,Hayır,Bursa,2019-09-01,6.3,22379.0,Kariyer Sitesi,Aktif,,,3.8,1.5,5,1
+C0301,Ad_301,Soyad_301,Kadın,1981-11-11,41,Evli,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Antalya,2022-11-01,3.2,54725.0,Referans,Aktif,,,2.6,3.3,8,5
+C0045,Ad_45,Soyad_45,Kadın,1974-02-18,44,Evli,Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,İzmir,2018-02-07,7.9,71608.0,Referans,Aktif,,,2.8,3.7,0,1
+C0354,Ad_354,Soyad_354,Kadın,1968-04-16,54,Evli,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İstanbul,2022-04-03,3.7,24274.0,LinkedIn,Aktif,,,3.0,3.4,5,3
+C0419,Ad_419,Soyad_419,Erkek,1980-06-30,35,Evli,Lisans,Lojistik,Lojistik Müdürü,Evet,İstanbul,2015-06-22,10.5,46480.0,İK Ajansı,Ayrıldı,2019-09-24,İş-Yaşam Dengesi,2.9,2.9,8,1
+C0236,Ad_236,Soyad_236,Erkek,1972-05-13,49,Bekâr,Lisans,Finans,Hazine Uzmanı,Hayır,Ankara,2021-05-01,4.7,56335.0,İK Ajansı,Aktif,,,2.0,3.9,25,2
+C0185,Ad_185,Soyad_185,Kadın,1998-11-05,25,Bekâr,Lisans,Satış,Satış Müdürü,Evet,Bursa,2023-10-30,2.2,35226.0,Kariyer Sitesi,Aktif,,,2.7,1.7,0,3
+C0456,Ad_456,Soyad_456,Erkek,1995-10-26,28,Evli,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İstanbul,2023-10-19,2.2,49197.0,Üniversite,Aktif,,,3.8,1.1,25,1
+C0263,Ad_263,Soyad_263,Erkek,1991-07-09,24,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,Bursa,2015-07-03,10.5,53602.0,İK Ajansı,Aktif,,,4.1,2.5,0,2
+C0452,Ad_452,Soyad_452,Kadın,1967-02-26,57,Evli,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İstanbul,2024-02-12,1.9,48027.0,Kariyer Sitesi,Aktif,,,4.3,1.5,5,5
+C0205,Ad_205,Soyad_205,Erkek,1964-06-05,52,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Ankara,2016-05-23,9.6,44361.0,LinkedIn,Ayrıldı,2018-10-10,Kendi İşi,3.2,3.0,5,1
+C0140,Ad_140,Soyad_140,Erkek,1963-11-14,52,Bekâr,Lisans,Satış,Satış Direktörü,Evet,İzmir,2015-11-01,10.2,42372.0,LinkedIn,Aktif,,,3.4,5.0,8,1
+C0259,Ad_259,Soyad_259,Kadın,1974-09-12,50,Evli,Ön Lisans,İnsan Kaynakları,Organizasyon Geliştirme Uzmanı,Hayır,Ankara,2024-08-30,1.3,14185.0,Referans,Aktif,,,4.0,3.2,25,0
+C0193,Ad_193,Soyad_193,Kadın,1992-03-14,29,Evli,Yüksek Lisans,Satış,Bölge Müdürü,Evet,Ankara,2021-03-07,4.8,49161.0,Referans,Aktif,,,2.5,2.9,5,2
+C0390,Ad_390,Soyad_390,Erkek,1991-08-02,25,Bekâr,Ön Lisans,Lojistik,Gümrük Uzmanı,Hayır,İstanbul,2016-07-26,9.4,20548.0,Referans,Aktif,,,2.7,2.5,8,0
+C0344,Ad_344,Soyad_344,Erkek,1958-11-07,57,Bekâr,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İstanbul,2015-10-24,10.2,36564.0,İK Ajansı,Ayrıldı,2022-07-29,Taşınma,3.6,4.0,8,5
+C0010,Ad_10,Soyad_10,Kadın,1972-04-18,46,Evli,Doktora,Bilgi Teknolojileri,Veri Analisti,Hayır,Antalya,2018-04-07,7.7,72977.0,Üniversite,Aktif,,,3.5,2.3,0,1
+C0389,Ad_389,Soyad_389,Erkek,1990-08-15,27,Evli,Lisans,Lojistik,Depo Sorumlusu,Hayır,İzmir,2017-08-08,8.4,53482.0,Üniversite,Aktif,,,3.5,2.8,0,5
+C0151,Ad_151,Soyad_151,Erkek,1980-10-05,40,Evli,Doktora,Satış,Satış Direktörü,Evet,İstanbul,2020-09-25,5.3,69081.0,İK Ajansı,Aktif,,,3.9,3.4,25,3
+C0219,Ad_219,Soyad_219,Kadın,1982-08-16,39,Bekâr,Lise,Finans,Muhasebeci,Hayır,Ankara,2021-08-06,4.4,40759.0,Şirket Web Sitesi,Aktif,,,2.8,2.7,18,3
+C0043,Ad_43,Soyad_43,Kadın,1969-11-25,55,Evli,Yüksek Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,Ankara,2024-11-11,1.1,59176.0,Referans,Aktif,,,3.7,3.7,8,0
+C0355,Ad_355,Soyad_355,Kadın,1988-01-15,36,Bekâr,Lisans,Üretim,Vardiya Amiri,Evet,Antalya,2024-01-06,2.0,38006.0,İK Ajansı,Aktif,,,2.3,2.6,2,3
+C0104,Ad_104,Soyad_104,Erkek,1995-07-01,25,Bekâr,Lisans,Pazarlama,SEO Uzmanı,Hayır,Bursa,2020-06-24,5.5,39203.0,Kariyer Sitesi,Aktif,,,3.9,3.7,5,0
+C0306,Ad_306,Soyad_306,Erkek,1996-11-13,24,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,İzmir,2020-11-07,5.2,27920.0,Üniversite,Aktif,,,3.5,2.6,8,2
+C0208,Ad_208,Soyad_208,Kadın,1967-09-23,56,Evli,Yüksek Lisans,Finans,Hazine Uzmanı,Hayır,İstanbul,2023-09-09,2.3,43064.0,LinkedIn,Aktif,,,4.8,4.6,2,2
+C0402,Ad_402,Soyad_402,Erkek,1984-11-10,36,Bekâr,Lisans,Lojistik,Gümrük Uzmanı,Hayır,İstanbul,2020-11-01,5.2,20005.0,Şirket Web Sitesi,Aktif,,,3.4,4.4,0,3
+C0312,Ad_312,Soyad_312,Erkek,1965-10-02,57,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,Ankara,2022-09-18,3.3,34956.0,İK Ajansı,Aktif,,,2.7,2.5,0,2
+C0042,Ad_42,Soyad_42,Erkek,1989-06-17,33,Bekâr,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İstanbul,2022-06-09,3.6,31970.0,İK Ajansı,Aktif,,,5.0,4.5,18,3
+C0027,Ad_27,Soyad_27,Erkek,1994-07-22,25,Evli,Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,İzmir,2019-07-16,6.5,26558.0,Üniversite,Ayrıldı,2022-05-06,Yönetim,2.8,3.7,0,1
+C0466,Ad_466,Soyad_466,Kadın,1992-06-14,24,Bekâr,Ön Lisans,Ar-Ge,Patent Uzmanı,Hayır,Bursa,2016-06-08,9.6,63905.0,LinkedIn,Aktif,,,3.2,3.9,12,0
+C0484,Ad_484,Soyad_484,Kadın,1972-12-01,45,Evli,Ön Lisans,Ar-Ge,Ürün Geliştirme Uzmanı,Hayır,Ankara,2017-11-20,8.1,58958.0,Kariyer Sitesi,Aktif,,,2.9,3.2,18,2
+C0078,Ad_78,Soyad_78,Erkek,1968-08-13,52,Evli,Ön Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,İstanbul,2020-07-31,5.4,20741.0,LinkedIn,Ayrıldı,2024-05-07,Yönetim,3.2,2.3,18,0
+C0330,Ad_330,Soyad_330,Kadın,1970-03-21,45,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2015-03-10,10.8,31472.0,Şirket Web Sitesi,Aktif,,,3.3,3.3,8,2
+C0371,Ad_371,Soyad_371,Kadın,1988-09-14,36,Bekâr,Lisans,Üretim,Bakım Teknisyeni,Hayır,Ankara,2024-09-05,1.3,29675.0,Üniversite,Ayrıldı,2025-03-25,Şirket Kültürü,3.3,2.3,0,5
+C0366,Ad_366,Soyad_366,Erkek,1975-10-03,42,Evli,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İzmir,2017-09-22,8.3,38165.0,İK Ajansı,Aktif,,,3.2,3.1,0,3
+C0248,Ad_248,Soyad_248,Kadın,1983-09-13,36,Evli,Lisans,Finans,Muhasebeci,Hayır,Ankara,2019-09-04,6.3,28327.0,LinkedIn,Aktif,,,2.9,1.9,0,1
+C0159,Ad_159,Soyad_159,Erkek,1992-07-22,23,Evli,Lisans,Satış,Bölge Müdürü,Evet,İstanbul,2015-07-17,10.5,57642.0,Şirket Web Sitesi,Aktif,,,3.9,2.5,5,0
+C0093,Ad_93,Soyad_93,Erkek,1968-03-30,47,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,Bursa,2015-03-19,10.8,65253.0,Şirket Web Sitesi,Aktif,,,3.7,3.6,2,2
+C0443,Ad_443,Soyad_443,Erkek,1971-05-26,53,Evli,Yüksek Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2024-05-12,1.6,60289.0,LinkedIn,Aktif,,,3.1,5.0,0,2
+C0408,Ad_408,Soyad_408,Erkek,1959-06-18,58,Bekâr,Lise,Lojistik,Lojistik Müdürü,Evet,İzmir,2017-06-03,8.6,29020.0,Şirket Web Sitesi,Ayrıldı,2023-07-14,Şirket Kültürü,2.9,4.3,0,2
+C0413,Ad_413,Soyad_413,Erkek,1992-02-18,30,Bekâr,Lise,Lojistik,Lojistik Uzmanı,Hayır,İstanbul,2022-02-10,3.9,33299.0,Şirket Web Sitesi,Aktif,,,3.0,3.0,0,0
+C0304,Ad_304,Soyad_304,Erkek,1993-05-18,28,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,İstanbul,2021-05-11,4.6,31084.0,Kariyer Sitesi,Aktif,,,3.0,2.2,0,0
+C0240,Ad_240,Soyad_240,Erkek,1999-06-08,25,Bekâr,Yüksek Lisans,Finans,Bütçe Uzmanı,Hayır,Ankara,2024-06-01,1.6,46171.0,Referans,Ayrıldı,2025-06-18,İş-Yaşam Dengesi,3.3,1.9,0,0
+C0075,Ad_75,Soyad_75,Kadın,1959-10-06,56,Bekâr,Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,Antalya,2015-09-22,10.3,82138.0,Üniversite,Aktif,,,3.7,4.4,5,2
+C0014,Ad_14,Soyad_14,Kadın,1967-06-19,53,Bekâr,Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,İzmir,2020-06-05,5.6,66698.0,Üniversite,Ayrıldı,2025-08-19,İş-Yaşam Dengesi,2.5,2.3,25,1
+C0469,Ad_469,Soyad_469,Kadın,1974-02-03,49,Evli,Lise,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2023-01-22,2.9,24615.0,Şirket Web Sitesi,Aktif,,,4.8,3.8,2,1
+C0487,Ad_487,Soyad_487,Kadın,1990-05-11,28,Bekâr,Lise,Ar-Ge,Tasarım Mühendisi,Hayır,Bursa,2018-05-04,7.7,31814.0,İK Ajansı,Aktif,,,2.6,1.7,8,0
+C0405,Ad_405,Soyad_405,Kadın,1996-09-22,22,Bekâr,Yüksek Lisans,Lojistik,Lojistik Müdürü,Evet,İstanbul,2018-09-17,7.3,28383.0,Referans,Aktif,,,4.2,2.9,8,2
+C0299,Ad_299,Soyad_299,Erkek,1977-10-12,39,Evli,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,Ankara,2016-10-02,9.3,57098.0,Üniversite,Aktif,,,3.9,2.5,5,0
+C0025,Ad_25,Soyad_25,Erkek,1961-12-30,57,Evli,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İstanbul,2018-12-16,7.0,42461.0,Kariyer Sitesi,Aktif,,,3.8,3.0,8,3
+C0412,Ad_412,Soyad_412,Kadın,1980-07-04,42,Bekâr,Lisans,Lojistik,Sevkiyat Koordinatörü,Hayır,İstanbul,2022-06-24,3.5,21228.0,Kariyer Sitesi,Aktif,,,3.1,5.0,0,2
+C0055,Ad_55,Soyad_55,Kadın,1995-02-28,26,Evli,Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,İzmir,2021-02-21,4.9,27888.0,Şirket Web Sitesi,Aktif,,,4.8,5.0,2,0
+C0472,Ad_472,Soyad_472,Erkek,1978-09-28,42,Bekâr,Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,Bursa,2020-09-17,5.3,24664.0,Üniversite,Aktif,,,2.6,3.4,8,3
+C0086,Ad_86,Soyad_86,Kadın,1991-03-11,29,Evli,Ön Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,Ankara,2020-03-03,5.8,18447.0,Referans,Aktif,,,4.3,2.9,0,5
+C0414,Ad_414,Soyad_414,Erkek,1978-01-02,44,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,Kocaeli,2021-12-22,4.0,34014.0,İK Ajansı,Aktif,,,2.9,1.8,8,5
+C0215,Ad_215,Soyad_215,Erkek,1967-04-02,51,Bekâr,Yüksek Lisans,Finans,İç Denetçi,Hayır,İstanbul,2018-03-20,7.8,63320.0,Kariyer Sitesi,Aktif,,,2.3,3.2,5,0
+C0421,Ad_421,Soyad_421,Erkek,1998-08-15,22,Bekâr,Lisans,Lojistik,Depo Sorumlusu,Hayır,Ankara,2020-08-09,5.4,17438.0,Üniversite,Aktif,,,5.0,3.2,8,3
+C0303,Ad_303,Soyad_303,Kadın,1983-12-01,39,Evli,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,Kocaeli,2022-11-21,3.1,20938.0,Kariyer Sitesi,Aktif,,,3.0,4.2,0,3
+C0131,Ad_131,Soyad_131,Kadın,1984-07-25,36,Bekâr,Yüksek Lisans,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2020-07-16,5.5,38711.0,Şirket Web Sitesi,Aktif,,,3.4,3.8,5,2
+C0269,Ad_269,Soyad_269,Erkek,1964-07-03,51,Bekâr,Lisans,İnsan Kaynakları,İK Uzmanı,Hayır,İstanbul,2015-06-21,10.5,23807.0,Kariyer Sitesi,Aktif,,,3.8,3.4,18,0
+C0153,Ad_153,Soyad_153,Erkek,1969-11-07,54,Bekâr,Lisans,Satış,Bölge Müdürü,Evet,Ankara,2023-10-25,2.2,22855.0,İK Ajansı,Aktif,,,2.1,3.3,5,3
+C0258,Ad_258,Soyad_258,Kadın,1988-11-26,35,Bekâr,Ön Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,İzmir,2023-11-18,2.1,24665.0,Referans,Ayrıldı,2024-11-09,Yönetim,2.9,1.0,2,0
+C0168,Ad_168,Soyad_168,Kadın,1967-04-01,54,Evli,Yüksek Lisans,Satış,İç Satış Uzmanı,Hayır,İzmir,2021-03-18,4.8,49757.0,Üniversite,Aktif,,,2.3,1.9,0,2
+C0173,Ad_173,Soyad_173,Erkek,1983-04-19,35,Bekâr,Lisans,Satış,Satış Müdürü,Evet,İstanbul,2018-04-10,7.7,44762.0,Şirket Web Sitesi,Ayrıldı,2024-07-11,Taşınma,3.5,2.1,5,1
+C0072,Ad_72,Soyad_72,Erkek,1978-12-29,41,Bekâr,Lisans,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,Bursa,2019-12-19,6.0,47983.0,Referans,Aktif,,,2.9,4.0,5,2
+C0302,Ad_302,Soyad_302,Erkek,1980-06-21,37,Evli,Doktora,Üretim,Kalite Kontrol Uzmanı,Hayır,Antalya,2017-06-12,8.6,63000.0,Kariyer Sitesi,Aktif,,,4.0,2.6,5,3
+C0352,Ad_352,Soyad_352,Kadın,1984-01-11,37,Bekâr,Ön Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2021-01-01,5.0,26533.0,İK Ajansı,Aktif,,,4.1,4.0,0,0
+C0327,Ad_327,Soyad_327,Kadın,1989-06-15,31,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,İzmir,2020-06-07,5.6,25460.0,Referans,Aktif,,,4.3,2.9,0,3
+C0138,Ad_138,Soyad_138,Erkek,1969-11-16,54,Evli,Yüksek Lisans,Satış,Bölge Müdürü,Evet,Kocaeli,2023-11-03,2.2,63548.0,LinkedIn,Aktif,,,3.2,3.8,2,2
+C0041,Ad_41,Soyad_41,Kadın,1972-06-23,51,Bekâr,Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Ankara,2023-06-11,2.6,46635.0,LinkedIn,Aktif,,,3.8,3.4,12,3
+C0136,Ad_136,Soyad_136,Kadın,1990-04-02,27,Evli,Ön Lisans,Satış,Satış Temsilcisi,Hayır,İstanbul,2017-03-26,8.8,25028.0,Şirket Web Sitesi,Ayrıldı,2022-06-20,Emeklilik,2.3,1.8,2,1
+C0364,Ad_364,Soyad_364,Kadın,1997-10-27,24,Evli,Lisans,Üretim,Vardiya Amiri,Evet,İzmir,2021-10-21,4.2,45887.0,Üniversite,Aktif,,,2.9,4.8,18,2
+C0381,Ad_381,Soyad_381,Erkek,1980-06-02,42,Evli,Lise,Lojistik,Sevkiyat Koordinatörü,Hayır,Kocaeli,2022-05-23,3.6,31371.0,Referans,Aktif,,,2.8,3.6,12,2
+C0430,Ad_430,Soyad_430,Erkek,1997-02-14,22,Bekâr,Lise,Lojistik,Lojistik Uzmanı,Hayır,İstanbul,2019-02-09,6.9,17386.0,İK Ajansı,Aktif,,,2.9,3.5,8,2
+C0287,Ad_287,Soyad_287,Kadın,1977-05-26,43,Evli,Lisans,İnsan Kaynakları,İK Müdürü,Evet,Antalya,2020-05-15,5.6,55017.0,İK Ajansı,Aktif,,,2.9,3.1,18,5
+C0175,Ad_175,Soyad_175,Erkek,1994-01-27,23,Bekâr,Lisans,Satış,Satış Temsilcisi,Hayır,Bursa,2017-01-21,8.9,31794.0,Kariyer Sitesi,Ayrıldı,2022-07-09,Emeklilik,2.7,2.5,0,1
+C0296,Ad_296,Soyad_296,Kadın,1988-02-29,32,Bekâr,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,Ankara,2020-02-21,5.9,42314.0,Şirket Web Sitesi,Aktif,,,4.2,4.2,12,1
+C0476,Ad_476,Soyad_476,Erkek,1974-12-19,50,Bekâr,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İstanbul,2024-12-06,1.1,44244.0,Üniversite,Aktif,,,4.5,3.6,12,1
+C0113,Ad_113,Soyad_113,Erkek,1972-06-24,49,Evli,Ön Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,İstanbul,2021-06-12,4.6,45819.0,Üniversite,Aktif,,,4.3,3.9,2,3
+C0073,Ad_73,Soyad_73,Erkek,1967-08-26,49,Bekâr,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2016-08-13,9.4,52769.0,Referans,Aktif,,,3.2,2.9,8,0
+C0373,Ad_373,Soyad_373,Kadın,1986-02-11,36,Bekâr,Yüksek Lisans,Üretim,Üretim Müdürü,Evet,Bursa,2022-02-02,3.9,45302.0,Kariyer Sitesi,Aktif,,,3.5,3.2,12,0
+C0295,Ad_295,Soyad_295,Erkek,1984-02-07,35,Evli,Ön Lisans,Üretim,Üretim Müdürü,Evet,Ankara,2019-01-29,6.9,35534.0,İK Ajansı,Ayrıldı,2024-09-01,Kendi İşi,2.6,2.4,0,5
+C0393,Ad_393,Soyad_393,Kadın,1989-07-18,33,Bekâr,Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Ankara,2022-07-10,3.5,20924.0,Şirket Web Sitesi,Aktif,,,2.8,2.6,8,3
+C0048,Ad_48,Soyad_48,Erkek,1959-05-13,57,Bekâr,Lise,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İzmir,2016-04-28,9.7,36897.0,Şirket Web Sitesi,Aktif,,,3.7,2.8,2,2
+C0246,Ad_246,Soyad_246,Kadın,1970-02-08,46,Evli,Doktora,Finans,Bütçe Uzmanı,Hayır,İstanbul,2016-01-28,9.9,33349.0,Kariyer Sitesi,Aktif,,,4.6,1.8,5,5
+C0178,Ad_178,Soyad_178,Erkek,1979-03-14,36,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Kocaeli,2015-03-05,10.8,36708.0,Şirket Web Sitesi,Aktif,,,3.6,4.2,18,1
+C0245,Ad_245,Soyad_245,Kadın,1980-10-19,44,Evli,Yüksek Lisans,Finans,Finansal Analist,Hayır,İzmir,2024-10-08,1.2,57407.0,Kariyer Sitesi,Aktif,,,1.5,2.8,18,0
+C0029,Ad_29,Soyad_29,Kadın,1968-09-04,56,Bekâr,Doktora,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,İstanbul,2024-08-21,1.4,64253.0,Üniversite,Ayrıldı,2025-12-22,Şirket Kültürü,2.5,3.7,12,2
+C0440,Ad_440,Soyad_440,Erkek,1979-04-20,43,Bekâr,Lisans,Lojistik,Sevkiyat Koordinatörü,Hayır,Ankara,2022-04-09,3.7,24874.0,Üniversite,Aktif,,,4.7,2.5,18,2
+C0340,Ad_340,Soyad_340,Kadın,1978-11-07,37,Evli,Yüksek Lisans,Üretim,Üretim Müdürü,Evet,Bursa,2015-10-29,10.2,20399.0,Kariyer Sitesi,Ayrıldı,2021-07-18,Taşınma,1.2,1.5,0,0
+C0477,Ad_477,Soyad_477,Erkek,1961-05-04,58,Bekâr,Lise,Ar-Ge,Ar-Ge Müdürü,Evet,İstanbul,2019-04-20,6.7,23902.0,Üniversite,Ayrıldı,2022-02-11,İş-Yaşam Dengesi,1.4,3.2,0,5
+C0084,Ad_84,Soyad_84,Kadın,1964-03-31,58,Evli,Yüksek Lisans,Pazarlama,Marka Yöneticisi,Hayır,İzmir,2022-03-17,3.8,56701.0,Kariyer Sitesi,Aktif,,,3.9,2.8,2,2
+C0192,Ad_192,Soyad_192,Erkek,1973-12-17,43,Evli,Lise,Satış,Satış Temsilcisi,Hayır,İzmir,2016-12-06,9.1,36325.0,Referans,Ayrıldı,2022-08-02,Şirket Kültürü,2.9,3.6,5,2
+C0088,Ad_88,Soyad_88,Erkek,1983-09-22,41,Evli,Lisans,Pazarlama,İçerik Yöneticisi,Hayır,İzmir,2024-09-11,1.3,30270.0,Şirket Web Sitesi,Ayrıldı,2025-05-30,Maaş Yetersizliği,2.3,3.8,5,3
+C0053,Ad_53,Soyad_53,Erkek,1983-02-05,40,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,İzmir,2023-01-26,2.9,83834.0,İK Ajansı,Aktif,,,2.9,3.2,0,2
+C0273,Ad_273,Soyad_273,Kadın,1985-02-18,35,Bekâr,Lisans,İnsan Kaynakları,İK Müdürü,Evet,Kocaeli,2020-02-10,5.9,28857.0,LinkedIn,Aktif,,,3.6,4.4,2,1
+C0314,Ad_314,Soyad_314,Erkek,1976-07-22,40,Bekâr,Lisans,Üretim,Vardiya Amiri,Evet,Kocaeli,2016-07-12,9.5,21356.0,LinkedIn,Aktif,,,3.4,5.0,18,0
+C0394,Ad_394,Soyad_394,Kadın,1971-09-28,47,Evli,Lise,Lojistik,Depo Sorumlusu,Hayır,Kocaeli,2018-09-16,7.3,11191.0,LinkedIn,Ayrıldı,2020-02-24,Yönetim,2.1,1.9,8,3
+C0171,Ad_171,Soyad_171,Kadın,1979-05-03,36,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2015-04-24,10.7,30172.0,Kariyer Sitesi,Aktif,,,4.9,4.7,5,2
+C0417,Ad_417,Soyad_417,Erkek,1999-01-15,25,Bekâr,Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,İzmir,2024-01-09,2.0,43266.0,Referans,Ayrıldı,2025-10-06,Kendi İşi,1.6,3.7,5,1
+C0177,Ad_177,Soyad_177,Erkek,1999-10-17,22,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2021-10-11,4.2,23397.0,Üniversite,Aktif,,,3.4,1.8,0,0
+C0351,Ad_351,Soyad_351,Erkek,1987-01-18,36,Bekâr,Lise,Üretim,Kalite Kontrol Uzmanı,Hayır,İzmir,2023-01-09,3.0,20494.0,LinkedIn,Ayrıldı,2023-08-26,Emeklilik,1.6,3.1,12,0
+C0473,Ad_473,Soyad_473,Erkek,1986-11-10,38,Bekâr,Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,İstanbul,2024-10-31,1.2,30099.0,İK Ajansı,Ayrıldı,2025-10-23,Şirket Kültürü,2.6,2.2,8,2
+C0320,Ad_320,Soyad_320,Erkek,1971-06-02,46,Bekâr,Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,İzmir,2017-05-21,8.6,46276.0,Kariyer Sitesi,Ayrıldı,2019-01-08,Taşınma,3.8,2.5,18,2
+C0277,Ad_277,Soyad_277,Kadın,1964-03-01,51,Evli,Doktora,İnsan Kaynakları,İK Uzmanı,Hayır,İzmir,2015-02-17,10.9,72000.0,LinkedIn,Aktif,,,3.3,4.0,25,0
+C0121,Ad_121,Soyad_121,Erkek,1986-12-07,37,Bekâr,Yüksek Lisans,Pazarlama,SEO Uzmanı,Hayır,İzmir,2023-11-28,2.1,56135.0,İK Ajansı,Aktif,,,3.2,2.1,5,0
+C0322,Ad_322,Soyad_322,Kadın,1974-09-12,46,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,Antalya,2020-08-31,5.3,20478.0,İK Ajansı,Aktif,,,4.3,3.4,12,1
+C0103,Ad_103,Soyad_103,Kadın,1963-03-05,54,Bekâr,Yüksek Lisans,Pazarlama,SEO Uzmanı,Hayır,Kocaeli,2017-02-19,8.9,36081.0,İK Ajansı,Ayrıldı,2020-02-24,Taşınma,2.5,1.0,8,3
+C0081,Ad_81,Soyad_81,Erkek,1973-05-05,47,Evli,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Kocaeli,2020-04-23,5.7,46957.0,Şirket Web Sitesi,Aktif,,,4.8,3.0,0,5
+C0155,Ad_155,Soyad_155,Kadın,1985-01-12,35,Evli,Lise,Satış,Bölge Müdürü,Evet,Kocaeli,2020-01-04,6.0,15984.0,Üniversite,Aktif,,,3.6,3.0,5,1
+C0446,Ad_446,Soyad_446,Erkek,1988-03-09,29,Evli,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,Ankara,2017-03-02,8.8,64732.0,Üniversite,Aktif,,,3.1,3.9,5,2
+C0179,Ad_179,Soyad_179,Erkek,1970-03-23,50,Evli,Ön Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,İstanbul,2020-03-10,5.8,14943.0,İK Ajansı,Aktif,,,3.4,4.5,12,5
+C0399,Ad_399,Soyad_399,Erkek,1979-10-14,44,Evli,Lisans,Lojistik,Lojistik Uzmanı,Hayır,İzmir,2023-10-03,2.2,27154.0,Şirket Web Sitesi,Aktif,,,3.1,3.8,25,2
+C0500,Ad_500,Soyad_500,Kadın,1988-12-08,35,Bekâr,Ön Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,Ankara,2023-11-30,2.1,47163.0,LinkedIn,Aktif,,,4.2,4.7,0,5
+C0176,Ad_176,Soyad_176,Kadın,1993-05-24,31,Evli,Ön Lisans,Satış,Bölge Müdürü,Evet,İzmir,2024-05-16,1.6,24707.0,Şirket Web Sitesi,Aktif,,,3.7,3.6,5,0
+C0396,Ad_396,Soyad_396,Kadın,1965-03-27,55,Bekâr,Lisans,Lojistik,Gümrük Uzmanı,Hayır,İstanbul,2020-03-13,5.8,20836.0,Şirket Web Sitesi,Ayrıldı,2025-01-25,Kendi İşi,3.5,2.0,0,0
+C0251,Ad_251,Soyad_251,Erkek,1971-09-06,50,Evli,Lise,Finans,Bütçe Uzmanı,Hayır,Antalya,2021-08-24,4.4,22450.0,Kariyer Sitesi,Aktif,,,3.7,3.6,8,3
+C0034,Ad_34,Soyad_34,Erkek,1967-01-14,48,Evli,Lise,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,İstanbul,2015-01-02,11.0,35016.0,İK Ajansı,Aktif,,,4.3,4.9,12,0
+C0495,Ad_495,Soyad_495,Erkek,1985-12-12,30,Bekâr,Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,Kocaeli,2015-12-05,10.1,54346.0,Üniversite,Aktif,,,5.0,4.0,0,0
+C0095,Ad_95,Soyad_95,Erkek,1969-05-24,51,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İzmir,2020-05-11,5.6,40780.0,Referans,Aktif,,,3.6,3.6,5,3
+C0118,Ad_118,Soyad_118,Kadın,1976-05-26,48,Evli,Yüksek Lisans,Pazarlama,Pazarlama Müdürü,Evet,Kocaeli,2024-05-14,1.6,43373.0,Referans,Aktif,,,2.4,4.7,5,0
+C0069,Ad_69,Soyad_69,Erkek,1970-06-27,45,Bekâr,Ön Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,İstanbul,2015-06-16,10.6,56360.0,İK Ajansı,Aktif,,,2.4,3.5,2,5
+C0423,Ad_423,Soyad_423,Erkek,1996-06-13,24,Evli,Lisans,Lojistik,Sevkiyat Koordinatörü,Hayır,Bursa,2020-06-07,5.6,33730.0,İK Ajansı,Aktif,,,4.1,3.6,25,5
+C0024,Ad_24,Soyad_24,Erkek,1972-11-27,47,Evli,Doktora,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Ankara,2019-11-16,6.1,68544.0,LinkedIn,Aktif,,,3.4,2.9,0,5
+C0279,Ad_279,Soyad_279,Erkek,1980-05-22,41,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,İstanbul,2021-05-12,4.6,28122.0,LinkedIn,Aktif,,,4.5,3.3,2,2
+C0008,Ad_8,Soyad_8,Kadın,1997-11-15,22,Evli,Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Ankara,2019-11-10,6.1,43819.0,Üniversite,Aktif,,,2.7,2.9,0,2
+C0367,Ad_367,Soyad_367,Kadın,1995-03-22,23,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,Bursa,2018-03-16,7.8,24064.0,Şirket Web Sitesi,Ayrıldı,2021-01-25,Şirket Kültürü,2.7,1.7,25,3
+C0347,Ad_347,Soyad_347,Kadın,1986-11-11,36,Bekâr,Yüksek Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İzmir,2022-11-02,3.2,42312.0,Üniversite,Aktif,,,3.7,1.5,5,3
+C0388,Ad_388,Soyad_388,Kadın,1971-10-21,47,Bekâr,Yüksek Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,Bursa,2018-10-09,7.2,39968.0,Kariyer Sitesi,Aktif,,,3.3,4.3,8,0
+C0358,Ad_358,Soyad_358,Erkek,1973-11-01,50,Evli,Yüksek Lisans,Üretim,Üretim Operatörü,Hayır,Kocaeli,2023-10-20,2.2,46783.0,İK Ajansı,Ayrıldı,2024-09-16,İş-Yaşam Dengesi,3.1,3.1,2,0
+C0036,Ad_36,Soyad_36,Kadın,1984-03-20,34,Evli,Lise,Bilgi Teknolojileri,Veri Analisti,Hayır,İstanbul,2018-03-12,7.8,18219.0,Şirket Web Sitesi,Aktif,,,3.8,5.0,5,5
+C0285,Ad_285,Soyad_285,Kadın,1999-03-24,23,Evli,Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Kocaeli,2022-03-18,3.8,20465.0,Üniversite,Aktif,,,4.8,3.8,5,3
+C0244,Ad_244,Soyad_244,Kadın,1990-02-15,30,Evli,Doktora,Finans,Hazine Uzmanı,Hayır,Antalya,2020-02-08,5.9,45756.0,İK Ajansı,Aktif,,,4.4,2.9,2,0
+C0105,Ad_105,Soyad_105,Erkek,1977-08-02,45,Bekâr,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,İzmir,2022-07-22,3.4,24845.0,Kariyer Sitesi,Ayrıldı,2025-06-20,Maaş Yetersizliği,2.6,1.0,2,5
+C0212,Ad_212,Soyad_212,Kadın,1993-08-04,26,Evli,Lise,Finans,İç Denetçi,Hayır,İzmir,2019-07-29,6.4,19132.0,Kariyer Sitesi,Aktif,,,3.8,3.3,8,0
+C0002,Ad_2,Soyad_2,Erkek,1985-11-23,37,Evli,Lisans,Bilgi Teknolojileri,DevOps Mühendisi,Hayır,İstanbul,2022-11-14,3.1,24196.0,Kariyer Sitesi,Aktif,,,1.9,3.9,0,0
+C0196,Ad_196,Soyad_196,Kadın,1971-05-26,46,Bekâr,Lise,Satış,İç Satış Uzmanı,Hayır,İzmir,2017-05-14,8.6,19314.0,Şirket Web Sitesi,Aktif,,,4.6,3.3,12,2
+C0271,Ad_271,Soyad_271,Kadın,1967-02-04,51,Bekâr,Ön Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,İzmir,2018-01-22,7.9,29080.0,Üniversite,Ayrıldı,2020-04-07,İş-Yaşam Dengesi,3.1,3.0,8,1
+C0283,Ad_283,Soyad_283,Kadın,1974-02-23,41,Bekâr,Yüksek Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,Bursa,2015-02-13,10.9,29890.0,İK Ajansı,Aktif,,,4.5,2.2,25,2
+C0492,Ad_492,Soyad_492,Kadın,1980-05-09,43,Evli,Ön Lisans,Ar-Ge,Patent Uzmanı,Hayır,Bursa,2023-04-29,2.7,45239.0,Şirket Web Sitesi,Aktif,,,2.0,3.1,0,2
+C0474,Ad_474,Soyad_474,Erkek,1973-05-14,44,Bekâr,Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,Bursa,2017-05-03,8.7,35490.0,Referans,Ayrıldı,2023-04-21,İş-Yaşam Dengesi,1.2,1.4,2,0
+C0275,Ad_275,Soyad_275,Kadın,1968-11-23,53,Bekâr,Lise,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Ankara,2021-11-10,4.1,23377.0,Şirket Web Sitesi,Aktif,,,4.8,2.4,0,0
+C0459,Ad_459,Soyad_459,Kadın,1965-03-20,58,Evli,Yüksek Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İstanbul,2023-03-06,2.8,63936.0,Kariyer Sitesi,Ayrıldı,2025-01-18,Kariyer Gelişimi,4.1,2.5,8,0
+C0392,Ad_392,Soyad_392,Kadın,1983-05-21,38,Evli,Yüksek Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,İzmir,2021-05-11,4.6,20070.0,Şirket Web Sitesi,Aktif,,,4.7,1.9,8,0
+C0328,Ad_328,Soyad_328,Kadın,1989-05-29,32,Evli,Lise,Üretim,Üretim Operatörü,Hayır,Bursa,2021-05-21,4.6,28602.0,Şirket Web Sitesi,Aktif,,,3.8,2.5,8,1
+C0038,Ad_38,Soyad_38,Erkek,1961-10-15,55,Bekâr,Lise,Bilgi Teknolojileri,Takım Lideri,Evet,Antalya,2016-10-01,9.3,33407.0,Üniversite,Aktif,,,4.0,4.5,25,2
+C0057,Ad_57,Soyad_57,Erkek,1974-11-02,42,Evli,Lise,Bilgi Teknolojileri,Veri Analisti,Hayır,Bursa,2016-10-22,9.2,25124.0,Üniversite,Aktif,,,4.5,3.2,8,0
+C0290,Ad_290,Soyad_290,Kadın,1998-06-11,23,Bekâr,Yüksek Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,İzmir,2021-06-05,4.6,60947.0,Üniversite,Aktif,,,4.8,2.8,2,5
+C0491,Ad_491,Soyad_491,Erkek,1990-04-04,28,Evli,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İstanbul,2018-03-28,7.8,58195.0,Üniversite,Aktif,,,3.5,2.5,8,2
+C0308,Ad_308,Soyad_308,Erkek,1994-05-06,27,Evli,Ön Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İzmir,2021-04-29,4.7,33574.0,LinkedIn,Aktif,,,3.9,3.4,2,2
+C0317,Ad_317,Soyad_317,Erkek,1988-05-01,33,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2021-04-23,4.7,20736.0,Kariyer Sitesi,Aktif,,,3.4,4.8,5,2
+C0374,Ad_374,Soyad_374,Erkek,1975-05-25,41,Bekâr,Ön Lisans,Üretim,Bakım Teknisyeni,Hayır,Antalya,2016-05-14,9.6,35955.0,Şirket Web Sitesi,Ayrıldı,2020-09-03,İş-Yaşam Dengesi,3.6,2.2,8,2
+C0183,Ad_183,Soyad_183,Erkek,1986-09-11,30,Evli,Lisans,Satış,Satış Müdürü,Evet,Ankara,2016-09-03,9.3,60010.0,Üniversite,Aktif,,,5.0,3.0,2,0
+C0286,Ad_286,Soyad_286,Erkek,1975-11-08,46,Bekâr,Lisans,İnsan Kaynakları,İK Uzmanı,Hayır,İstanbul,2021-10-27,4.2,21540.0,Referans,Aktif,,,3.5,3.1,5,3
+C0315,Ad_315,Soyad_315,Kadın,1972-02-02,45,Bekâr,Ön Lisans,Üretim,Üretim Müdürü,Evet,Ankara,2017-01-21,8.9,28684.0,Üniversite,Aktif,,,3.9,3.1,8,3
+C0148,Ad_148,Soyad_148,Erkek,1965-04-10,57,Evli,Lisans,Satış,Bölge Müdürü,Evet,Antalya,2022-03-27,3.8,28373.0,Referans,Ayrıldı,2024-04-07,İş-Yaşam Dengesi,2.7,2.1,8,0
+C0428,Ad_428,Soyad_428,Erkek,1990-05-23,29,Evli,Yüksek Lisans,Lojistik,Lojistik Uzmanı,Hayır,İstanbul,2019-05-16,6.6,59255.0,Referans,Aktif,,,5.0,3.4,0,5
+C0123,Ad_123,Soyad_123,Erkek,1994-06-26,30,Evli,Lise,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2024-06-18,1.5,15450.0,Üniversite,Aktif,,,2.6,3.6,18,0
+C0234,Ad_234,Soyad_234,Kadın,1990-06-29,32,Bekâr,Lisans,Finans,Hazine Uzmanı,Hayır,İstanbul,2022-06-21,3.5,49012.0,Şirket Web Sitesi,Ayrıldı,2025-12-26,Şirket Kültürü,2.3,2.4,8,0
+C0221,Ad_221,Soyad_221,Kadın,1990-12-01,30,Bekâr,Lisans,Finans,Finansal Analist,Hayır,İzmir,2020-11-23,5.1,58672.0,Kariyer Sitesi,Aktif,,,3.0,3.8,5,1
+C0375,Ad_375,Soyad_375,Kadın,1982-02-05,42,Bekâr,Lisans,Üretim,Bakım Teknisyeni,Hayır,İstanbul,2024-01-26,1.9,13553.0,Referans,Aktif,,,4.0,3.3,2,1
+C0112,Ad_112,Soyad_112,Kadın,1973-06-28,45,Bekâr,Lisans,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2018-06-17,7.5,32820.0,Referans,Aktif,,,3.6,3.6,2,2
+C0218,Ad_218,Soyad_218,Kadın,1978-10-05,46,Bekâr,Lise,Finans,Bütçe Uzmanı,Hayır,Kocaeli,2024-09-23,1.3,33964.0,İK Ajansı,Aktif,,,3.3,3.0,0,3
+C0335,Ad_335,Soyad_335,Kadın,1999-03-16,22,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,İstanbul,2021-03-10,4.8,39937.0,Kariyer Sitesi,Ayrıldı,2023-09-21,Maaş Yetersizliği,2.0,2.7,5,1
+C0020,Ad_20,Soyad_20,Kadın,1993-03-28,24,Evli,Yüksek Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2017-03-22,8.8,93344.0,Üniversite,Ayrıldı,2022-12-15,Yönetim,2.8,2.8,2,0
+C0383,Ad_383,Soyad_383,Kadın,1961-12-10,58,Bekâr,Ön Lisans,Lojistik,Lojistik Müdürü,Evet,İzmir,2019-11-26,6.1,34026.0,Kariyer Sitesi,Aktif,,,3.2,3.2,12,0
+C0409,Ad_409,Soyad_409,Kadın,1969-01-13,52,Evli,Yüksek Lisans,Lojistik,Sevkiyat Koordinatörü,Hayır,İstanbul,2020-12-31,5.0,41272.0,Kariyer Sitesi,Aktif,,,3.3,3.8,18,1
+C0376,Ad_376,Soyad_376,Kadın,1978-03-28,46,Evli,Lise,Üretim,Üretim Müdürü,Evet,Bursa,2024-03-16,1.8,12866.0,Referans,Aktif,,,4.2,2.3,0,3
+C0018,Ad_18,Soyad_18,Kadın,1993-05-26,23,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Bursa,2016-05-20,9.6,62527.0,İK Ajansı,Aktif,,,4.7,1.9,2,3
+C0342,Ad_342,Soyad_342,Erkek,1996-11-20,24,Evli,Yüksek Lisans,Üretim,Bakım Teknisyeni,Hayır,Ankara,2020-11-14,5.1,36791.0,Şirket Web Sitesi,Ayrıldı,2023-12-30,Şirket Kültürü,1.3,1.1,2,0
+C0005,Ad_5,Soyad_5,Kadın,1962-12-18,53,Evli,Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,Bursa,2015-12-05,10.1,47389.0,Üniversite,Aktif,,,3.2,3.8,0,2
+C0341,Ad_341,Soyad_341,Erkek,1981-04-24,35,Bekâr,Lisans,Üretim,Üretim Operatörü,Hayır,Ankara,2016-04-15,9.7,44562.0,LinkedIn,Aktif,,,4.0,2.4,18,2
+C0060,Ad_60,Soyad_60,Kadın,1999-11-16,23,Bekâr,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Kocaeli,2022-11-10,3.1,54077.0,Şirket Web Sitesi,Ayrıldı,2025-07-28,Emeklilik,4.6,1.2,5,0
+C0480,Ad_480,Soyad_480,Erkek,1995-02-17,25,Bekâr,Lisans,Ar-Ge,Patent Uzmanı,Hayır,İzmir,2020-02-11,5.9,24139.0,Kariyer Sitesi,Aktif,,,3.5,2.3,2,2
+C0264,Ad_264,Soyad_264,Kadın,1972-11-19,44,Evli,Lisans,İnsan Kaynakları,Organizasyon Geliştirme Uzmanı,Hayır,Bursa,2016-11-08,9.2,29748.0,Üniversite,Aktif,,,3.1,3.5,2,0
+C0272,Ad_272,Soyad_272,Kadın,1969-01-10,52,Bekâr,Yüksek Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Kocaeli,2020-12-28,5.0,65499.0,Üniversite,Aktif,,,3.9,2.3,2,0
+C0356,Ad_356,Soyad_356,Erkek,1966-04-04,57,Bekâr,Yüksek Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Bursa,2023-03-21,2.8,41240.0,Referans,Aktif,,,4.8,3.0,12,2
+C0407,Ad_407,Soyad_407,Erkek,1995-03-04,23,Bekâr,Ön Lisans,Lojistik,Tedarik Zinciri Analisti,Hayır,İzmir,2018-02-26,7.8,23861.0,LinkedIn,Aktif,,,4.4,4.2,18,3
+C0071,Ad_71,Soyad_71,Kadın,1991-02-10,28,Bekâr,Yüksek Lisans,Bilgi Teknolojileri,Yazılım Geliştirici,Hayır,Antalya,2019-02-03,6.9,27488.0,Üniversite,Ayrıldı,2023-05-21,Kariyer Gelişimi,3.0,2.7,2,1
+C0323,Ad_323,Soyad_323,Erkek,1979-04-06,45,Evli,Lisans,Üretim,Üretim Müdürü,Evet,İstanbul,2024-03-25,1.8,41372.0,Şirket Web Sitesi,Aktif,,,1.9,4.0,12,3
+C0350,Ad_350,Soyad_350,Erkek,1990-11-24,30,Bekâr,Ön Lisans,Üretim,Vardiya Amiri,Evet,İzmir,2020-11-16,5.1,39410.0,Şirket Web Sitesi,Aktif,,,3.5,2.4,8,0
+C0483,Ad_483,Soyad_483,Erkek,1966-09-03,51,Evli,Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,Ankara,2017-08-21,8.4,70417.0,Üniversite,Aktif,,,3.8,2.8,0,5
+C0225,Ad_225,Soyad_225,Erkek,1963-09-12,57,Evli,Lisans,Finans,Bütçe Uzmanı,Hayır,Ankara,2020-08-28,5.3,22901.0,Şirket Web Sitesi,Aktif,,,3.0,3.0,5,1
+C0438,Ad_438,Soyad_438,Kadın,1975-05-02,41,Bekâr,Lise,Lojistik,Sevkiyat Koordinatörü,Hayır,Antalya,2016-04-21,9.7,24383.0,Şirket Web Sitesi,Aktif,,,3.3,2.7,5,5
+C0229,Ad_229,Soyad_229,Kadın,1970-07-22,49,Evli,Yüksek Lisans,Finans,Finansal Analist,Hayır,Bursa,2019-07-10,6.5,39083.0,LinkedIn,Ayrıldı,2021-08-03,Yönetim,2.1,2.2,2,3
+C0411,Ad_411,Soyad_411,Erkek,1960-05-21,58,Bekâr,Lisans,Lojistik,Depo Sorumlusu,Hayır,İstanbul,2018-05-07,7.7,35682.0,Üniversite,Aktif,,,3.2,3.1,2,0
+C0233,Ad_233,Soyad_233,Erkek,1991-09-25,24,Evli,Lisans,Finans,Finans Müdürü,Evet,İstanbul,2015-09-19,10.3,60675.0,Referans,Aktif,,,2.7,4.9,12,2
+C0359,Ad_359,Soyad_359,Erkek,1995-09-21,29,Evli,Lisans,Üretim,Üretim Operatörü,Hayır,Ankara,2024-09-13,1.3,29036.0,İK Ajansı,Aktif,,,2.8,4.2,5,0
+C0455,Ad_455,Soyad_455,Kadın,1985-01-10,34,Bekâr,Lise,Ar-Ge,Patent Uzmanı,Hayır,İstanbul,2019-01-02,7.0,34078.0,LinkedIn,Ayrıldı,2019-12-12,Maaş Yetersizliği,2.6,1.9,0,0
+C0047,Ad_47,Soyad_47,Erkek,1986-06-28,36,Evli,Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,İzmir,2022-06-19,3.5,30429.0,Şirket Web Sitesi,Ayrıldı,2024-11-28,İş-Yaşam Dengesi,2.6,4.0,2,3
+C0434,Ad_434,Soyad_434,Kadın,1975-01-04,49,Bekâr,Lisans,Lojistik,Sevkiyat Koordinatörü,Hayır,Antalya,2023-12-23,2.0,47456.0,Üniversite,Aktif,,,3.4,5.0,8,3
+C0467,Ad_467,Soyad_467,Erkek,1997-11-04,26,Evli,Doktora,Ar-Ge,Tasarım Mühendisi,Hayır,Ankara,2023-10-29,2.2,35033.0,Üniversite,Aktif,,,4.9,2.0,12,1
+C0398,Ad_398,Soyad_398,Erkek,2000-09-03,23,Evli,Lisans,Lojistik,Depo Sorumlusu,Hayır,İstanbul,2023-08-29,2.3,38710.0,İK Ajansı,Aktif,,,4.6,4.1,8,3
+C0157,Ad_157,Soyad_157,Erkek,1974-05-15,48,Evli,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Kocaeli,2022-05-03,3.7,46097.0,Referans,Aktif,,,3.5,3.1,0,0
+C0382,Ad_382,Soyad_382,Kadın,1987-09-16,37,Bekâr,Lisans,Lojistik,Lojistik Müdürü,Evet,İstanbul,2024-09-06,1.3,39199.0,Kariyer Sitesi,Aktif,,,3.2,2.2,2,0
+C0203,Ad_203,Soyad_203,Erkek,1971-05-07,49,Evli,Lisans,Satış,Satış Temsilcisi,Hayır,İstanbul,2020-04-24,5.7,61779.0,Üniversite,Ayrıldı,2023-10-10,Maaş Yetersizliği,3.2,1.9,0,2
+C0200,Ad_200,Soyad_200,Erkek,1964-07-19,58,Bekâr,Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Ankara,2022-07-05,3.5,50376.0,LinkedIn,Aktif,,,3.0,2.7,5,0
+C0186,Ad_186,Soyad_186,Kadın,1980-01-22,39,Evli,Doktora,Satış,Anahtar Müşteri Yöneticisi,Hayır,İzmir,2019-01-12,7.0,26670.0,Kariyer Sitesi,Aktif,,,3.7,3.9,2,0
+C0331,Ad_331,Soyad_331,Erkek,1962-11-16,56,Evli,Yüksek Lisans,Üretim,Vardiya Amiri,Evet,İstanbul,2018-11-02,7.2,59226.0,Referans,Aktif,,,3.0,2.1,2,1
+C0451,Ad_451,Soyad_451,Kadın,1978-11-12,42,Evli,Yüksek Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2020-11-01,5.2,80260.0,Referans,Ayrıldı,2024-08-14,Kariyer Gelişimi,2.3,1.3,8,3
+C0062,Ad_62,Soyad_62,Erkek,1997-01-26,23,Evli,Ön Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,Ankara,2020-01-21,5.9,56274.0,Kariyer Sitesi,Aktif,,,2.8,3.4,12,0
+C0169,Ad_169,Soyad_169,Kadın,1989-01-11,34,Evli,Lisans,Satış,Satış Temsilcisi,Hayır,İzmir,2023-01-03,3.0,16644.0,LinkedIn,Aktif,,,3.6,2.4,0,3
+C0145,Ad_145,Soyad_145,Erkek,1997-03-28,26,Bekâr,Lisans,Satış,Bölge Müdürü,Evet,İzmir,2023-03-22,2.8,32861.0,Referans,Aktif,,,4.2,2.9,2,2
+C0180,Ad_180,Soyad_180,Erkek,1987-08-29,35,Bekâr,Lisans,Satış,Satış Müdürü,Evet,İzmir,2022-08-20,3.4,54884.0,LinkedIn,Aktif,,,3.4,4.9,5,3
+C0460,Ad_460,Soyad_460,Kadın,1994-11-20,29,Bekâr,Lise,Ar-Ge,Patent Uzmanı,Hayır,İstanbul,2023-11-13,2.1,19828.0,İK Ajansı,Aktif,,,5.0,3.0,2,1
+C0111,Ad_111,Soyad_111,Erkek,1977-09-14,46,Evli,Lisans,Pazarlama,Pazarlama Müdürü,Evet,Bursa,2023-09-03,2.3,29986.0,İK Ajansı,Ayrıldı,2025-09-19,Taşınma,3.3,2.0,8,2
+C0054,Ad_54,Soyad_54,Kadın,1969-11-23,54,Bekâr,Lisans,Bilgi Teknolojileri,IT Destek Uzmanı,Hayır,İstanbul,2023-11-10,2.1,30915.0,İK Ajansı,Aktif,,,3.0,1.8,25,2
+C0316,Ad_316,Soyad_316,Kadın,2001-05-13,23,Evli,Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Bursa,2024-05-07,1.7,12687.0,Şirket Web Sitesi,Aktif,,,2.2,2.9,12,3
+C0369,Ad_369,Soyad_369,Erkek,1985-11-02,38,Evli,Yüksek Lisans,Üretim,Üretim Operatörü,Hayır,Bursa,2023-10-24,2.2,50207.0,LinkedIn,Aktif,,,5.0,2.9,25,3
+C0475,Ad_475,Soyad_475,Erkek,1986-10-09,34,Bekâr,Yüksek Lisans,Ar-Ge,Tasarım Mühendisi,Hayır,İstanbul,2020-09-30,5.3,57556.0,LinkedIn,Aktif,,,2.5,2.9,5,0
+C0070,Ad_70,Soyad_70,Erkek,1971-09-02,47,Evli,Ön Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2018-08-21,7.4,28070.0,Referans,Ayrıldı,2022-05-07,İş-Yaşam Dengesi,2.3,2.5,18,2
+C0237,Ad_237,Soyad_237,Kadın,1962-12-17,58,Evli,Yüksek Lisans,Finans,Hazine Uzmanı,Hayır,İstanbul,2020-12-02,5.1,65932.0,Şirket Web Sitesi,Aktif,,,3.8,5.0,18,3
+C0239,Ad_239,Soyad_239,Kadın,1964-03-08,58,Bekâr,Ön Lisans,Finans,Muhasebeci,Hayır,Kocaeli,2022-02-22,3.9,25904.0,İK Ajansı,Aktif,,,3.5,3.0,25,5
+C0030,Ad_30,Soyad_30,Erkek,1969-12-05,46,Bekâr,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,İzmir,2015-11-24,10.1,29868.0,Şirket Web Sitesi,Aktif,,,4.0,4.6,5,2
+C0074,Ad_74,Soyad_74,Kadın,1989-11-26,30,Evli,Ön Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,İstanbul,2019-11-19,6.1,18368.0,LinkedIn,Aktif,,,2.8,3.3,8,1
+C0197,Ad_197,Soyad_197,Erkek,1981-01-08,37,Bekâr,Yüksek Lisans,Satış,Bölge Müdürü,Evet,Bursa,2017-12-30,8.0,66136.0,Kariyer Sitesi,Aktif,,,5.0,2.4,8,2
+C0195,Ad_195,Soyad_195,Erkek,1981-09-11,34,Evli,Lisans,Satış,Satış Müdürü,Evet,İzmir,2015-09-03,10.3,20226.0,Üniversite,Aktif,,,3.3,2.7,8,0
+C0216,Ad_216,Soyad_216,Erkek,1982-06-20,42,Evli,Yüksek Lisans,Finans,Finans Müdürü,Evet,İzmir,2024-06-09,1.6,56432.0,İK Ajansı,Aktif,,,3.1,2.8,12,2
+C0334,Ad_334,Soyad_334,Kadın,1991-05-01,26,Bekâr,Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Ankara,2017-04-24,8.7,15666.0,Kariyer Sitesi,Aktif,,,4.1,2.1,18,1
+C0044,Ad_44,Soyad_44,Kadın,1989-10-21,31,Bekâr,Ön Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,İzmir,2020-10-13,5.2,54994.0,Şirket Web Sitesi,Ayrıldı,2025-08-07,Yönetim,1.5,2.4,8,2
+C0262,Ad_262,Soyad_262,Kadın,1975-08-28,43,Evli,Lisans,İnsan Kaynakları,Organizasyon Geliştirme Uzmanı,Hayır,Bursa,2018-08-17,7.4,28527.0,LinkedIn,Aktif,,,3.1,3.4,12,0
+C0247,Ad_247,Soyad_247,Kadın,1968-01-17,50,Evli,Yüksek Lisans,Finans,Muhasebeci,Hayır,İstanbul,2018-01-04,8.0,78214.0,Kariyer Sitesi,Aktif,,,2.8,3.4,25,0
+C0101,Ad_101,Soyad_101,Erkek,1972-03-05,48,Evli,Yüksek Lisans,Pazarlama,Marka Yöneticisi,Hayır,İstanbul,2020-02-22,5.9,41682.0,Referans,Aktif,,,3.4,2.7,0,2
+C0479,Ad_479,Soyad_479,Kadın,1996-04-06,24,Bekâr,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,Bursa,2020-03-31,5.8,49415.0,İK Ajansı,Aktif,,,4.7,2.3,5,0
+C0163,Ad_163,Soyad_163,Kadın,1981-07-17,40,Evli,Lisans,Satış,Bölge Müdürü,Evet,İstanbul,2021-07-07,4.5,38096.0,LinkedIn,Aktif,,,2.4,2.2,12,3
+C0444,Ad_444,Soyad_444,Kadın,1980-09-29,37,Bekâr,Ön Lisans,Ar-Ge,Ürün Geliştirme Uzmanı,Hayır,İstanbul,2017-09-20,8.3,35498.0,Referans,Aktif,,,2.0,3.9,25,3
+C0429,Ad_429,Soyad_429,Erkek,1997-06-15,25,Evli,Lise,Lojistik,Lojistik Uzmanı,Hayır,Kocaeli,2022-06-09,3.6,29180.0,İK Ajansı,Ayrıldı,2025-09-25,Şirket Kültürü,3.8,3.1,2,0
+C0181,Ad_181,Soyad_181,Erkek,1969-10-05,48,Bekâr,Lisans,Satış,Satış Temsilcisi,Hayır,Ankara,2017-09-23,8.3,30224.0,Şirket Web Sitesi,Aktif,,,2.3,4.2,5,2
+C0361,Ad_361,Soyad_361,Kadın,1962-03-03,55,Bekâr,Yüksek Lisans,Üretim,Üretim Operatörü,Hayır,Bursa,2017-02-17,8.9,44217.0,Şirket Web Sitesi,Ayrıldı,2023-06-14,Şirket Kültürü,2.2,1.9,0,0
+C0149,Ad_149,Soyad_149,Kadın,1987-12-15,35,Bekâr,Lise,Satış,Satış Müdürü,Evet,Kocaeli,2022-12-06,3.1,30527.0,Referans,Aktif,,,3.6,3.6,0,0
+C0009,Ad_9,Soyad_9,Erkek,1968-11-14,48,Bekâr,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,İstanbul,2016-11-02,9.2,45249.0,Şirket Web Sitesi,Aktif,,,2.5,3.2,0,2
+C0058,Ad_58,Soyad_58,Erkek,1968-03-05,48,Evli,Lisans,Bilgi Teknolojileri,Veri Analisti,Hayır,Antalya,2016-02-22,9.9,50769.0,Referans,Aktif,,,4.6,3.0,2,1
+C0499,Ad_499,Soyad_499,Kadın,1962-05-21,55,Evli,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İstanbul,2017-05-07,8.7,50412.0,Üniversite,Aktif,,,2.1,2.2,5,3
+C0232,Ad_232,Soyad_232,Erkek,1992-02-26,25,Evli,Lise,Finans,Muhasebeci,Hayır,Ankara,2017-02-19,8.9,38416.0,Şirket Web Sitesi,Aktif,,,2.2,3.9,2,3
+C0395,Ad_395,Soyad_395,Erkek,1985-03-28,34,Evli,Lisans,Lojistik,Lojistik Müdürü,Evet,Antalya,2019-03-20,6.8,33499.0,Üniversite,Aktif,,,3.0,4.0,12,3
+C0223,Ad_223,Soyad_223,Kadın,1962-05-03,57,Bekâr,Ön Lisans,Finans,Hazine Uzmanı,Hayır,Ankara,2019-04-19,6.7,33264.0,Üniversite,Aktif,,,3.8,2.4,2,0
+C0170,Ad_170,Soyad_170,Kadın,1984-08-22,39,Evli,Lisans,Satış,Satış Direktörü,Evet,İstanbul,2023-08-13,2.4,36720.0,Kariyer Sitesi,Aktif,,,3.2,1.5,0,2
+C0102,Ad_102,Soyad_102,Kadın,1978-10-24,44,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İstanbul,2022-10-13,3.2,30423.0,Kariyer Sitesi,Aktif,,,2.8,2.4,18,1
+C0496,Ad_496,Soyad_496,Kadın,2001-05-11,23,Evli,Lisans,Ar-Ge,Ürün Geliştirme Uzmanı,Hayır,Antalya,2024-05-05,1.7,39023.0,LinkedIn,Aktif,,,3.9,2.4,12,0
+C0447,Ad_447,Soyad_447,Erkek,1970-04-16,48,Evli,Yüksek Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İstanbul,2018-04-04,7.7,56104.0,İK Ajansı,Aktif,,,3.9,4.4,0,3
+C0033,Ad_33,Soyad_33,Kadın,1978-09-22,40,Evli,Ön Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,Antalya,2018-09-12,7.3,23211.0,Kariyer Sitesi,Ayrıldı,2024-02-19,Emeklilik,3.6,1.0,12,0
+C0158,Ad_158,Soyad_158,Erkek,1989-12-05,26,Evli,Yüksek Lisans,Satış,Anahtar Müşteri Yöneticisi,Hayır,Ankara,2015-11-29,10.1,54115.0,İK Ajansı,Aktif,,,3.7,2.4,25,3
+C0454,Ad_454,Soyad_454,Kadın,1998-07-07,22,Bekâr,Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İstanbul,2020-07-01,5.5,63622.0,Referans,Aktif,,,2.5,3.0,0,3
+C0129,Ad_129,Soyad_129,Erkek,1978-02-06,40,Evli,Ön Lisans,Pazarlama,SEO Uzmanı,Hayır,İstanbul,2018-01-27,7.9,41521.0,Kariyer Sitesi,Aktif,,,3.8,3.5,8,5
+C0228,Ad_228,Soyad_228,Erkek,1991-02-27,28,Evli,Ön Lisans,Finans,Finans Müdürü,Evet,Bursa,2019-02-20,6.9,31379.0,Üniversite,Aktif,,,2.6,3.3,5,1
+C0281,Ad_281,Soyad_281,Kadın,1972-03-01,45,Evli,Lisans,İnsan Kaynakları,İşe Alım Uzmanı,Hayır,İstanbul,2017-02-18,8.9,53303.0,LinkedIn,Ayrıldı,2018-09-19,İş-Yaşam Dengesi,3.0,4.3,8,0
+C0280,Ad_280,Soyad_280,Erkek,1995-02-28,27,Bekâr,Lisans,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Ankara,2022-02-21,3.9,45746.0,Üniversite,Aktif,,,2.6,4.7,12,3
+C0391,Ad_391,Soyad_391,Erkek,1983-12-13,34,Bekâr,Lisans,Lojistik,Lojistik Uzmanı,Hayır,Ankara,2017-12-04,8.1,52414.0,Referans,Ayrıldı,2020-05-18,Kariyer Gelişimi,4.1,2.0,5,0
+C0348,Ad_348,Soyad_348,Erkek,1972-12-01,45,Evli,Yüksek Lisans,Üretim,Üretim Operatörü,Hayır,İstanbul,2017-11-20,8.1,34992.0,Şirket Web Sitesi,Aktif,,,4.2,2.0,8,0
+C0353,Ad_353,Soyad_353,Erkek,1997-01-05,22,Bekâr,Lisans,Üretim,Vardiya Amiri,Evet,Antalya,2018-12-31,7.0,36885.0,Referans,Aktif,,,2.8,3.0,2,5
+C0448,Ad_448,Soyad_448,Erkek,1959-03-23,56,Evli,Doktora,Ar-Ge,Kıdemli Araştırmacı,Hayır,Ankara,2015-03-09,10.8,43849.0,LinkedIn,Aktif,,,2.2,4.5,5,5
+C0242,Ad_242,Soyad_242,Erkek,1978-11-10,41,Evli,Ön Lisans,Finans,Hazine Uzmanı,Hayır,İstanbul,2019-10-31,6.2,30282.0,Kariyer Sitesi,Aktif,,,3.0,1.9,0,1
+C0464,Ad_464,Soyad_464,Kadın,1989-01-30,27,Bekâr,Lise,Ar-Ge,Ürün Geliştirme Uzmanı,Hayır,Antalya,2016-01-24,9.9,33562.0,Kariyer Sitesi,Aktif,,,4.9,3.9,18,3
+C0298,Ad_298,Soyad_298,Kadın,1969-09-23,46,Evli,Doktora,Üretim,Bakım Teknisyeni,Hayır,İzmir,2015-09-12,10.3,63000.0,Şirket Web Sitesi,Aktif,,,4.3,2.9,5,0
+C0063,Ad_63,Soyad_63,Kadın,1981-01-17,38,Bekâr,Lise,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,İzmir,2019-01-08,7.0,15606.0,Üniversite,Aktif,,,3.8,3.8,8,1
+C0416,Ad_416,Soyad_416,Kadın,1995-09-04,22,Evli,Lisans,Lojistik,Depo Sorumlusu,Hayır,Bursa,2017-08-29,8.3,34062.0,Referans,Aktif,,,4.0,3.9,5,0
+C0482,Ad_482,Soyad_482,Kadın,1987-04-03,31,Evli,Yüksek Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İstanbul,2018-03-26,7.8,47752.0,Üniversite,Aktif,,,4.3,3.0,12,5
+C0049,Ad_49,Soyad_49,Erkek,1970-04-21,53,Evli,Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,Ankara,2023-04-08,2.7,67191.0,Referans,Aktif,,,3.9,3.7,0,0
+C0363,Ad_363,Soyad_363,Kadın,1966-03-06,52,Bekâr,Yüksek Lisans,Üretim,Kalite Kontrol Uzmanı,Hayır,Ankara,2018-02-21,7.9,32069.0,Üniversite,Aktif,,,2.3,3.8,0,1
+C0198,Ad_198,Soyad_198,Erkek,1966-03-06,49,Evli,Lisans,Satış,Bölge Müdürü,Evet,İstanbul,2015-02-22,10.9,68237.0,Referans,Aktif,,,3.6,3.1,25,0
+C0457,Ad_457,Soyad_457,Kadın,1972-09-24,43,Bekâr,Yüksek Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,İzmir,2015-09-14,10.3,72857.0,LinkedIn,Aktif,,,2.7,4.4,18,3
+C0450,Ad_450,Soyad_450,Erkek,1958-05-01,58,Evli,Ön Lisans,Ar-Ge,Patent Uzmanı,Hayır,Ankara,2016-04-16,9.7,55174.0,Üniversite,Aktif,,,3.1,2.7,0,5
+C0309,Ad_309,Soyad_309,Erkek,1996-09-10,27,Evli,Lise,Üretim,Üretim Müdürü,Evet,Kocaeli,2023-09-04,2.3,23778.0,Şirket Web Sitesi,Aktif,,,2.9,4.3,5,0
+C0493,Ad_493,Soyad_493,Kadın,1995-04-20,24,Evli,Lise,Ar-Ge,Araştırma Mühendisi,Hayır,Ankara,2019-04-14,6.7,40476.0,LinkedIn,Aktif,,,3.3,3.2,8,0
+C0109,Ad_109,Soyad_109,Erkek,1990-06-13,34,Evli,Yüksek Lisans,Pazarlama,SEO Uzmanı,Hayır,Antalya,2024-06-04,1.6,22463.0,Kariyer Sitesi,Aktif,,,3.8,1.4,5,5
+C0378,Ad_378,Soyad_378,Kadın,1973-10-25,45,Bekâr,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Antalya,2018-10-14,7.2,26555.0,Şirket Web Sitesi,Aktif,,,4.2,1.9,0,0
+C0252,Ad_252,Soyad_252,Kadın,1973-08-19,50,Evli,Lisans,Finans,Bütçe Uzmanı,Hayır,İzmir,2023-08-07,2.4,49571.0,Referans,Ayrıldı,2024-07-02,Maaş Yetersizliği,2.1,1.0,2,1
+C0490,Ad_490,Soyad_490,Kadın,1990-02-02,29,Evli,Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,Antalya,2019-01-26,6.9,66022.0,İK Ajansı,Aktif,,,4.1,2.9,2,2
+C0035,Ad_35,Soyad_35,Kadın,1986-04-15,29,Evli,Lise,Bilgi Teknolojileri,QA Mühendisi,Hayır,Ankara,2015-04-08,10.7,46011.0,Referans,Aktif,,,3.7,2.5,0,0
+C0017,Ad_17,Soyad_17,Kadın,1962-04-05,58,Evli,Lisans,Bilgi Teknolojileri,Proje Yöneticisi,Hayır,Ankara,2020-03-21,5.8,67500.0,Şirket Web Sitesi,Aktif,,,1.9,2.4,2,0
+C0267,Ad_267,Soyad_267,Erkek,1998-05-01,26,Evli,Lisans,İnsan Kaynakları,İK Uzmanı,Hayır,İstanbul,2024-04-24,1.7,22742.0,İK Ajansı,Ayrıldı,2025-05-03,Maaş Yetersizliği,2.0,3.4,8,2
+C0122,Ad_122,Soyad_122,Kadın,1969-01-21,52,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,İzmir,2021-01-08,5.0,41343.0,Şirket Web Sitesi,Aktif,,,4.3,3.4,5,2
+C0133,Ad_133,Soyad_133,Kadın,1993-08-04,29,Evli,Lisans,Pazarlama,Sosyal Medya Uzmanı,Hayır,Kocaeli,2022-07-28,3.4,20412.0,Kariyer Sitesi,Aktif,,,4.0,3.0,5,0
+C0470,Ad_470,Soyad_470,Kadın,1985-08-22,34,Bekâr,Lisans,Ar-Ge,Araştırma Mühendisi,Hayır,Bursa,2019-08-14,6.4,34258.0,Kariyer Sitesi,Aktif,,,4.3,3.0,2,1
+C0013,Ad_13,Soyad_13,Erkek,2002-01-03,23,Evli,Ön Lisans,Bilgi Teknolojileri,Sistem Yöneticisi,Hayır,İzmir,2024-12-28,1.0,40462.0,İK Ajansı,Aktif,,,4.8,2.6,5,3
+C0226,Ad_226,Soyad_226,Erkek,1990-06-22,28,Evli,Lisans,Finans,Finans Müdürü,Evet,İzmir,2018-06-15,7.6,65585.0,Referans,Aktif,,,3.6,1.6,12,5
+C0325,Ad_325,Soyad_325,Erkek,1969-09-04,52,Evli,Yüksek Lisans,Üretim,Üretim Planlama Uzmanı,Hayır,Ankara,2021-08-22,4.4,25374.0,Kariyer Sitesi,Aktif,,,3.9,3.4,0,1
+C0207,Ad_207,Soyad_207,Kadın,1984-12-13,39,Evli,Lisans,Finans,Bütçe Uzmanı,Hayır,Kocaeli,2023-12-04,2.1,34619.0,Referans,Aktif,,,2.8,4.0,8,2
+C0134,Ad_134,Soyad_134,Erkek,1989-08-12,29,Bekâr,Lisans,Pazarlama,Dijital Pazarlama Uzmanı,Hayır,Ankara,2018-08-05,7.4,25760.0,Şirket Web Sitesi,Aktif,,,3.2,3.8,0,3
+C0046,Ad_46,Soyad_46,Erkek,1998-03-20,22,Evli,Doktora,Bilgi Teknolojileri,QA Mühendisi,Hayır,Kocaeli,2020-03-14,5.8,57795.0,Şirket Web Sitesi,Aktif,,,2.3,2.7,12,2
+C0137,Ad_137,Soyad_137,Kadın,1983-11-01,35,Evli,Yüksek Lisans,Satış,Satış Müdürü,Evet,İzmir,2018-10-23,7.2,43535.0,Kariyer Sitesi,Aktif,,,2.4,4.6,2,0
+C0068,Ad_68,Soyad_68,Kadın,1987-02-17,32,Evli,Yüksek Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,Antalya,2019-02-09,6.9,63061.0,Kariyer Sitesi,Aktif,,,4.3,4.5,2,2
+C0418,Ad_418,Soyad_418,Erkek,1987-03-05,31,Evli,Lisans,Lojistik,Lojistik Müdürü,Evet,Antalya,2018-02-25,7.9,38531.0,Kariyer Sitesi,Aktif,,,4.5,3.3,5,5
+C0311,Ad_311,Soyad_311,Erkek,1977-11-02,40,Bekâr,Yüksek Lisans,Üretim,Üretim Müdürü,Evet,İstanbul,2017-10-23,8.2,53551.0,LinkedIn,Aktif,,,3.9,2.7,5,2
+C0052,Ad_52,Soyad_52,Kadın,2000-09-21,24,Bekâr,Ön Lisans,Bilgi Teknolojileri,Takım Lideri,Evet,Kocaeli,2024-09-15,1.3,25884.0,LinkedIn,Ayrıldı,2025-06-05,Yönetim,1.5,2.9,12,0
+C0201,Ad_201,Soyad_201,Erkek,1976-09-16,40,Bekâr,Lisans,Satış,Bölge Müdürü,Evet,Kocaeli,2016-09-06,9.3,21132.0,Kariyer Sitesi,Aktif,,,3.2,3.0,12,1
+C0023,Ad_23,Soyad_23,Kadın,1985-04-16,33,Evli,Lisans,Bilgi Teknolojileri,QA Mühendisi,Hayır,Kocaeli,2018-04-08,7.7,69768.0,Kariyer Sitesi,Aktif,,,3.7,2.3,5,2
+C0442,Ad_442,Soyad_442,Erkek,1964-08-20,55,Bekâr,Lisans,Ar-Ge,Patent Uzmanı,Hayır,Kocaeli,2019-08-07,6.4,55355.0,Kariyer Sitesi,Aktif,,,4.3,4.5,12,3
+C0230,Ad_230,Soyad_230,Kadın,1991-10-21,28,Evli,Yüksek Lisans,Finans,Bütçe Uzmanı,Hayır,İzmir,2019-10-14,6.2,61834.0,Referans,Ayrıldı,2025-02-22,Maaş Yetersizliği,3.3,1.0,12,3
+C0318,Ad_318,Soyad_318,Kadın,1992-03-31,26,Evli,Lisans,Üretim,Üretim Operatörü,Hayır,İstanbul,2018-03-25,7.8,24230.0,Üniversite,Aktif,,,2.7,4.4,0,0
+C0132,Ad_132,Soyad_132,Kadın,1967-11-10,53,Bekâr,Lisans,Pazarlama,SEO Uzmanı,Hayır,Bursa,2020-10-27,5.2,41895.0,İK Ajansı,Aktif,,,1.6,5.0,2,0
+C0346,Ad_346,Soyad_346,Erkek,1975-07-09,40,Evli,Lisans,Üretim,Vardiya Amiri,Evet,İstanbul,2015-06-29,10.5,23508.0,Üniversite,Aktif,,,5.0,4.3,12,2
+C0453,Ad_453,Soyad_453,Erkek,1969-09-13,55,Bekâr,Yüksek Lisans,Ar-Ge,Kıdemli Araştırmacı,Hayır,İzmir,2024-08-30,1.3,53314.0,LinkedIn,Aktif,,,3.5,4.5,0,3
+C0243,Ad_243,Soyad_243,Erkek,1973-06-19,50,Evli,Ön Lisans,Finans,Bütçe Uzmanı,Hayır,İzmir,2023-06-07,2.6,39745.0,Referans,Aktif,,,3.0,3.5,2,3
+C0468,Ad_468,Soyad_468,Erkek,1986-11-12,38,Bekâr,Lise,Ar-Ge,Tasarım Mühendisi,Hayır,Ankara,2024-11-02,1.2,28545.0,Üniversite,Aktif,,,4.4,2.1,12,3
+C0403,Ad_403,Soyad_403,Kadın,1974-05-13,43,Evli,Lisans,Lojistik,Gümrük Uzmanı,Hayır,İstanbul,2017-05-02,8.7,29537.0,Kariyer Sitesi,Aktif,,,3.0,2.4,8,0
+C0268,Ad_268,Soyad_268,Erkek,1974-07-28,49,Evli,Yüksek Lisans,İnsan Kaynakları,Bordro Uzmanı,Hayır,Ankara,2023-07-16,2.5,38013.0,Üniversite,Ayrıldı,2025-06-26,Taşınma,3.1,1.0,0,1
+C0338,Ad_338,Soyad_338,Erkek,1993-02-12,22,Bekâr,Doktora,Üretim,Üretim Müdürü,Evet,İstanbul,2015-02-07,10.9,63000.0,LinkedIn,Aktif,,,4.1,2.3,2,1
+C0498,Ad_498,Soyad_498,Erkek,1996-08-11,22,Evli,Lisans,Ar-Ge,Ar-Ge Müdürü,Evet,İzmir,2018-08-06,7.4,61790.0,Şirket Web Sitesi,Aktif,,,3.3,4.0,0,2
+C0274,Ad_274,Soyad_274,Kadın,1987-09-22,34,Bekâr,Lise,İnsan Kaynakları,Eğitim ve Gelişim Uzmanı,Hayır,Antalya,2021-09-13,4.3,11882.0,LinkedIn,Ayrıldı,2025-01-23,Maaş Yetersizliği,3.6,3.2,5,3
+C0202,Ad_202,Soyad_202,Kadın,1971-01-13,53,Bekâr,Ön Lisans,Satış,İç Satış Uzmanı,Hayır,Ankara,2023-12-31,2.0,16469.0,Şirket Web Sitesi,Ayrıldı,2025-01-10,Yönetim,3.6,4.4,5,0
+C0379,Ad_379,Soyad_379,Erkek,1999-05-12,25,Bekâr,Ön Lisans,Üretim,Vardiya Amiri,Evet,Kocaeli,2024-05-05,1.7,19397.0,LinkedIn,Aktif,,,3.1,3.1,0,1
